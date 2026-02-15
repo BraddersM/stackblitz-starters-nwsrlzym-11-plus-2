@@ -1,0 +1,96 @@
+{
+  "subject": "nvr",
+  "topicId": "sequences",
+  "topicTitle": "Shape Sequences",
+  "level": "intermediate",
+  "intro": {
+    "whatYouWillLearn": [
+      "Spotting multiple changes in one sequence",
+      "Tracking rotation + shading together",
+      "Identifying increasing patterns"
+    ],
+    "keyRule": "Check every feature: shape, size, shading, rotation, number of sides."
+  },
+  "workedExamples": [
+    {
+      "title": "Example 1",
+      "prompt": "Square (white), Square (grey), Square (black), ____",
+      "steps": ["Colour darkens each time.", "White → Grey → Black → White (cycle)."],
+      "answer": "White square"
+    }
+  ],
+  "practice": [
+    {
+      "id": "nvr-s-i-p1",
+      "subSkill": "multi-change",
+      "prompt": "Triangle up (white), Triangle right (white), Triangle down (white), ____",
+      "answerType": "mcq",
+      "choices": ["Triangle left", "Triangle up", "Triangle right", "Triangle down"],
+      "correctAnswer": "Triangle left",
+      "hints": ["Rotates 90° clockwise.", "Up → Right → Down → Left", "So Left."],
+      "solutionSteps": ["90° rotation → Left"]
+    },
+    {
+      "id": "nvr-s-i-p2",
+      "subSkill": "count-pattern",
+      "prompt": "2 lines, 4 lines, 8 lines, ____",
+      "answerType": "mcq",
+      "choices": ["10", "12", "14", "16"],
+      "correctAnswer": "16",
+      "hints": ["Number doubles each time.", "2 → 4 → 8 → 16", "So 16."],
+      "solutionSteps": ["×2 each time → 16"]
+    },
+    {
+      "id": "nvr-s-i-p3",
+      "subSkill": "multi-change",
+      "prompt": "Small white square, Small black square, Large white square, ____",
+      "answerType": "mcq",
+      "choices": ["Large black square", "Small white square", "Large grey square", "Small black square"],
+      "correctAnswer": "Large black square",
+      "hints": ["Colour alternates.", "Size increases every 2 steps.", "So Large black."],
+      "solutionSteps": ["Alternating colour + size → Large black"]
+    },
+    {
+      "id": "nvr-s-i-p4",
+      "subSkill": "rotation",
+      "prompt": "Arrow up, Arrow down, Arrow up, ____",
+      "answerType": "mcq",
+      "choices": ["Up", "Down", "Left", "Right"],
+      "correctAnswer": "Down",
+      "hints": ["Flips 180° each time.", "Up → Down → Up → Down", "So Down."],
+      "solutionSteps": ["Flip 180° → Down"]
+    },
+    {
+      "id": "nvr-s-i-p5",
+      "subSkill": "count-pattern",
+      "prompt": "3 dots, 6 dots, 12 dots, ____",
+      "answerType": "mcq",
+      "choices": ["18", "20", "24", "30"],
+      "correctAnswer": "24",
+      "hints": ["Number doubles each time.", "3 → 6 → 12 → 24", "So 24."],
+      "solutionSteps": ["×2 each time → 24"]
+    },
+    {
+      "id": "nvr-s-i-p6",
+      "subSkill": "multi-change",
+      "prompt": "White circle, Black square, White circle, ____",
+      "answerType": "mcq",
+      "choices": ["Black square", "White square", "Black circle", "White triangle"],
+      "correctAnswer": "Black square",
+      "hints": ["Pattern repeats every 2 shapes.", "White circle → Black square → repeat.", "So Black square."],
+      "solutionSteps": ["Repeats every 2 → Black square"]
+    }
+  ],
+  "test": [
+    { "id": "nvr-s-i-t1", "subSkill": "rotation", "prompt": "Up, Left, Down, ____", "answerType": "mcq", "choices": ["Right", "Up", "Left", "Down"], "correctAnswer": "Right" },
+    { "id": "nvr-s-i-t2", "subSkill": "count-pattern", "prompt": "4, 8, 16, ____", "answerType": "mcq", "choices": ["24", "28", "32", "36"], "correctAnswer": "32" },
+    { "id": "nvr-s-i-t3", "subSkill": "multi-change", "prompt": "Small white, Large white, Small black, ____", "answerType": "mcq", "choices": ["Large black", "Small white", "Large grey", "Small black"], "correctAnswer": "Large black" },
+    { "id": "nvr-s-i-t4", "subSkill": "rotation", "prompt": "Right, Up, Left, ____", "answerType": "mcq", "choices": ["Down", "Right", "Left", "Up"], "correctAnswer": "Down" },
+    { "id": "nvr-s-i-t5", "subSkill": "count-pattern", "prompt": "5, 10, 20, ____", "answerType": "mcq", "choices": ["25", "30", "35", "40"], "correctAnswer": "40" },
+    { "id": "nvr-s-i-t6", "subSkill": "multi-change", "prompt": "White star, Black star, White star, ____", "answerType": "mcq", "choices": ["Black star", "White star", "Grey star", "Circle"], "correctAnswer": "Black star" },
+    { "id": "nvr-s-i-t7", "subSkill": "count-pattern", "prompt": "6, 12, 24, ____", "answerType": "mcq", "choices": ["30", "36", "42", "48"], "correctAnswer": "48" },
+    { "id": "nvr-s-i-t8", "subSkill": "rotation", "prompt": "Left, Down, Right, ____", "answerType": "mcq", "choices": ["Up", "Left", "Right", "Down"], "correctAnswer": "Up" },
+    { "id": "nvr-s-i-t9", "subSkill": "multi-change", "prompt": "Circle white, Square white, Circle black, ____", "answerType": "mcq", "choices": ["Square black", "Circle white", "Square grey", "Triangle black"], "correctAnswer": "Square black" },
+    { "id": "nvr-s-i-t10", "subSkill": "count-pattern", "prompt": "7, 14, 28, ____", "answerType": "mcq", "choices": ["35", "42", "49", "56"], "correctAnswer": "56" }
+  ]
+}

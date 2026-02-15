@@ -1,0 +1,102 @@
+{
+  "subject": "vr",
+  "topicId": "synonyms",
+  "topicTitle": "Synonyms",
+  "level": "intermediate",
+  "intro": {
+    "whatYouWillLearn": [
+      "Choosing the best synonym (closest shade of meaning)",
+      "Avoiding common trap words",
+      "Working with slightly harder vocabulary"
+    ],
+    "keyRule": "Pick the closest meaning, not just a word that ‘kind of fits’. Check the tone (positive/negative) too."
+  },
+  "workedExamples": [
+    {
+      "title": "Example 1",
+      "prompt": "Choose the synonym for ANCIENT",
+      "steps": ["Ancient means very old.", "Pick ‘old’ not ‘interesting’."],
+      "answer": "old"
+    },
+    {
+      "title": "Example 2",
+      "prompt": "Choose the synonym for GLANCE",
+      "steps": ["Glance means a quick look.", "Pick ‘peek’ not ‘stare’."],
+      "answer": "peek"
+    }
+  ],
+  "practice": [
+    {
+      "id": "vrs-i-p1",
+      "subSkill": "vocab",
+      "prompt": "Choose the synonym for DROWSY",
+      "answerType": "mcq",
+      "choices": ["sleepy", "stormy", "shiny", "speedy"],
+      "correctAnswer": "sleepy",
+      "hints": ["Drowsy is how you feel when you might fall asleep.", "Think: sleepy.", "Sleepy is correct."],
+      "solutionSteps": ["DROWSY → SLEEPY"]
+    },
+    {
+      "id": "vrs-i-p2",
+      "subSkill": "vocab",
+      "prompt": "Choose the synonym for OBSERVE",
+      "answerType": "mcq",
+      "choices": ["watch", "whisper", "wander", "wobble"],
+      "correctAnswer": "watch",
+      "hints": ["Observe means look carefully.", "Think: watch/notice.", "Watch is closest."],
+      "solutionSteps": ["OBSERVE → WATCH"]
+    },
+    {
+      "id": "vrs-i-p3",
+      "subSkill": "trap-choices",
+      "prompt": "Choose the synonym for FURIOUS",
+      "answerType": "mcq",
+      "choices": ["tired", "very angry", "excited", "careful"],
+      "correctAnswer": "very angry",
+      "hints": ["Furious is a strong feeling.", "It means extremely angry.", "So choose very angry."],
+      "solutionSteps": ["FURIOUS → VERY ANGRY"]
+    },
+    {
+      "id": "vrs-i-p4",
+      "subSkill": "vocab",
+      "prompt": "Choose the synonym for TINY",
+      "answerType": "mcq",
+      "choices": ["huge", "minute", "mighty", "muddy"],
+      "correctAnswer": "minute",
+      "hints": ["Tiny means very small.", "Minute (my-NOOT) means very small.", "So choose minute."],
+      "solutionSteps": ["TINY → MINUTE"]
+    },
+    {
+      "id": "vrs-i-p5",
+      "subSkill": "tone",
+      "prompt": "Choose the synonym for GENEROUS",
+      "answerType": "mcq",
+      "choices": ["mean", "giving", "glowing", "greedy"],
+      "correctAnswer": "giving",
+      "hints": ["Generous is positive.", "It means happy to give/share.", "So choose giving."],
+      "solutionSteps": ["GENEROUS → GIVING"]
+    },
+    {
+      "id": "vrs-i-p6",
+      "subSkill": "vocab",
+      "prompt": "Choose the synonym for RETURN",
+      "answerType": "mcq",
+      "choices": ["come back", "run away", "remember", "repeat"],
+      "correctAnswer": "come back",
+      "hints": ["Return means go back.", "Think: come back.", "Come back is correct."],
+      "solutionSteps": ["RETURN → COME BACK"]
+    }
+  ],
+  "test": [
+    { "id": "vrs-i-t1", "subSkill": "vocab", "prompt": "Choose the synonym for FRAGILE", "answerType": "mcq", "choices": ["breakable", "bouncy", "brave", "bright"], "correctAnswer": "breakable" },
+    { "id": "vrs-i-t2", "subSkill": "vocab", "prompt": "Choose the synonym for ASSIST", "answerType": "mcq", "choices": ["help", "hide", "hurt", "hurry"], "correctAnswer": "help" },
+    { "id": "vrs-i-t3", "subSkill": "tone", "prompt": "Choose the synonym for POLITE", "answerType": "mcq", "choices": ["rude", "courteous", "rapid", "random"], "correctAnswer": "courteous" },
+    { "id": "vrs-i-t4", "subSkill": "trap-choices", "prompt": "Choose the synonym for EAGER", "answerType": "mcq", "choices": ["keen", "empty", "equal", "early"], "correctAnswer": "keen" },
+    { "id": "vrs-i-t5", "subSkill": "vocab", "prompt": "Choose the synonym for STRANGE", "answerType": "mcq", "choices": ["odd", "old", "open", "only"], "correctAnswer": "odd" },
+    { "id": "vrs-i-t6", "subSkill": "vocab", "prompt": "Choose the synonym for MERELY", "answerType": "mcq", "choices": ["only", "nearly", "surely", "slowly"], "correctAnswer": "only" },
+    { "id": "vrs-i-t7", "subSkill": "vocab", "prompt": "Choose the synonym for REST", "answerType": "mcq", "choices": ["relax", "reply", "return", "remove"], "correctAnswer": "relax" },
+    { "id": "vrs-i-t8", "subSkill": "tone", "prompt": "Choose the synonym for GRUMPY", "answerType": "mcq", "choices": ["cheerful", "grouchy", "gentle", "glad"], "correctAnswer": "grouchy" },
+    { "id": "vrs-i-t9", "subSkill": "vocab", "prompt": "Choose the synonym for SELECT", "answerType": "mcq", "choices": ["choose", "chase", "change", "charge"], "correctAnswer": "choose" },
+    { "id": "vrs-i-t10", "subSkill": "vocab", "prompt": "Choose the synonym for SILENT", "answerType": "mcq", "choices": ["quiet", "quick", "quite", "quilt"], "correctAnswer": "quiet" }
+  ]
+}

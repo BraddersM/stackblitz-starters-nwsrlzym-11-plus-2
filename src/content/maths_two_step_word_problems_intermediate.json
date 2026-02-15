@@ -1,0 +1,100 @@
+{
+  "subject": "maths",
+  "topicId": "two-step-word-problems",
+  "topicTitle": "Two-step Word Problems",
+  "level": "intermediate",
+  "intro": {
+    "whatYouWillLearn": [
+      "Two-step problems with mixed operations",
+      "Choosing the correct order of steps",
+      "Simple unit conversions inside word problems"
+    ],
+    "keyRule": "Write mini steps. If you see ‘each’, think multiply/divide. If you see ‘left’, think subtract. Check your answer fits."
+  },
+  "workedExamples": [
+    {
+      "title": "Example 1",
+      "prompt": "A shop sells pencils in packs of 6. Rosie buys 4 packs. She gives 7 pencils away. How many does she have left?",
+      "steps": ["Total pencils = 4 × 6 = 24", "Left = 24 − 7 = 17"],
+      "answer": "17"
+    },
+    {
+      "title": "Example 2",
+      "prompt": "A rope is 2 m 40 cm long. 85 cm is cut off. How long is left in cm?",
+      "steps": ["2 m 40 cm = 240 cm", "240 − 85 = 155 cm"],
+      "answer": "155"
+    }
+  ],
+  "practice": [
+    {
+      "id": "wp-i-p1",
+      "subSkill": "multiply-then-subtract",
+      "prompt": "A cake costs £9. Aisha buys 3 cakes and uses a £30 voucher. How much voucher value is left?",
+      "answerType": "mcq",
+      "choices": ["£1", "£2", "£3", "£4"],
+      "correctAnswer": "£3",
+      "hints": ["Total cost first.", "3 × 9 = 27", "30 − 27 = 3"],
+      "solutionSteps": ["Total cost = 3 × 9 = 27", "Voucher left = 30 − 27 = 3"]
+    },
+    {
+      "id": "wp-i-p2",
+      "subSkill": "divide-then-subtract",
+      "prompt": "72 stickers are shared equally among 8 children. Each child gives 2 stickers to a friend. How many stickers does each child have left?",
+      "answerType": "mcq",
+      "choices": ["5", "6", "7", "8"],
+      "correctAnswer": "7",
+      "hints": ["Share equally first.", "72 ÷ 8 = 9", "9 − 2 = 7"],
+      "solutionSteps": ["Each gets 72 ÷ 8 = 9", "Each left = 9 − 2 = 7"]
+    },
+    {
+      "id": "wp-i-p3",
+      "subSkill": "unit-conversion",
+      "prompt": "Type the answer: A rope is 2 metres 40 cm long. 85 cm is cut off. How long is left (in cm)?",
+      "answerType": "numeric",
+      "correctAnswer": "155",
+      "hints": ["Convert to cm first.", "2 m 40 cm = 240 cm", "240 − 85 = 155"],
+      "solutionSteps": ["2 m 40 cm = 240 cm", "240 − 85 = 155 cm"]
+    },
+    {
+      "id": "wp-i-p4",
+      "subSkill": "add-then-multiply",
+      "prompt": "A box holds 9 red balls and 6 blue balls. How many balls are in 4 boxes?",
+      "answerType": "mcq",
+      "choices": ["40", "48", "60", "72"],
+      "correctAnswer": "60",
+      "hints": ["Total in 1 box first.", "9 + 6 = 15", "15 × 4 = 60"],
+      "solutionSteps": ["Balls per box = 9 + 6 = 15", "For 4 boxes: 15 × 4 = 60"]
+    },
+    {
+      "id": "wp-i-p5",
+      "subSkill": "two-step-with-remainder",
+      "prompt": "53 children go on a trip. Each minibus holds 8 children. How many minibuses are needed?",
+      "answerType": "mcq",
+      "choices": ["6", "7", "8", "9"],
+      "correctAnswer": "7",
+      "hints": ["Divide 53 by 8.", "53 ÷ 8 = 6 remainder 5", "Remainder means you need one more bus → 7"],
+      "solutionSteps": ["53 ÷ 8 = 6 remainder 5", "Need 1 extra minibus → 7"]
+    },
+    {
+      "id": "wp-i-p6",
+      "subSkill": "multi-step-money",
+      "prompt": "Type the answer: A book costs £8 and a pen costs £3. Jack buys 2 books and 3 pens. What is the total cost?",
+      "answerType": "numeric",
+      "correctAnswer": "25",
+      "hints": ["Books first.", "2 × 8 = 16", "Pens: 3 × 3 = 9, total = 16 + 9 = 25"],
+      "solutionSteps": ["Books: 2 × 8 = 16", "Pens: 3 × 3 = 9", "Total = 16 + 9 = 25"]
+    }
+  ],
+  "test": [
+    { "id": "wp-i-t1", "subSkill": "multiply-then-subtract", "prompt": "A ticket costs £7. Ben buys 4 tickets and pays with £40. Change?", "answerType": "mcq", "choices": ["£10", "£11", "£12", "£13"], "correctAnswer": "£12" },
+    { "id": "wp-i-t2", "subSkill": "divide-then-subtract", "prompt": "96 grapes are shared between 12 bowls. 3 grapes are eaten from each bowl. How many left in each bowl?", "answerType": "mcq", "choices": ["5", "6", "7", "8"], "correctAnswer": "5" },
+    { "id": "wp-i-t3", "subSkill": "unit-conversion", "prompt": "Type the answer: A bottle holds 1 litre 25 ml. 300 ml is poured out. How much is left (in ml)?", "answerType": "numeric", "correctAnswer": "725" },
+    { "id": "wp-i-t4", "subSkill": "two-step-with-remainder", "prompt": "67 pupils need coaches. Each coach holds 15 pupils. How many coaches are needed?", "answerType": "mcq", "choices": ["4", "5", "6", "7"], "correctAnswer": "5" },
+    { "id": "wp-i-t5", "subSkill": "add-then-multiply", "prompt": "A pack has 11 stickers and 4 badges. How many items in 5 packs?", "answerType": "mcq", "choices": ["55", "60", "65", "75"], "correctAnswer": "75" },
+    { "id": "wp-i-t6", "subSkill": "multi-step-money", "prompt": "Type the answer: A sandwich costs £4 and a drink costs £2. Sarah buys 3 sandwiches and 2 drinks. Total cost?", "answerType": "numeric", "correctAnswer": "16" },
+    { "id": "wp-i-t7", "subSkill": "two-step-with-remainder", "prompt": "41 cookies are packed into boxes of 6. How many boxes are needed?", "answerType": "mcq", "choices": ["6", "7", "8", "9"], "correctAnswer": "7" },
+    { "id": "wp-i-t8", "subSkill": "multiply-then-add", "prompt": "Type the answer: A club meets 3 times a week. Each meeting lasts 45 minutes. How many minutes per week?", "answerType": "numeric", "correctAnswer": "135" },
+    { "id": "wp-i-t9", "subSkill": "unit-conversion", "prompt": "Type the answer: A ribbon is 350 cm long. 1 metre is cut off. How long is left (in cm)?", "answerType": "numeric", "correctAnswer": "250" },
+    { "id": "wp-i-t10", "subSkill": "divide-then-add", "prompt": "84 sweets are shared among 7 children. Then each child gets 2 more sweets. How many does each child have now?", "answerType": "mcq", "choices": ["12", "14", "15", "16"], "correctAnswer": "14" }
+  ]
+}

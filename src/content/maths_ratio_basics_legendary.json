@@ -1,0 +1,49 @@
+{
+  "subject": "maths",
+  "topicId": "ratio-basics",
+  "topicTitle": "Ratio Basics",
+  "level": "legendary",
+  "intro": {
+    "whatYouWillLearn": [
+      "Multi-step ratio problems",
+      "Reverse ratio reasoning",
+      "Hidden totals"
+    ],
+    "keyRule": "Sometimes you must find one part from partial information before finding totals."
+  },
+  "workedExamples": [
+    {
+      "title": "Example 1",
+      "prompt": "The ratio A:B is 4:7. The difference between A and B is 21. Find A.",
+      "steps": ["Difference in parts = 7 − 4 = 3", "3 parts = 21", "1 part = 7", "A = 4 × 7 = 28"],
+      "answer": "28"
+    }
+  ],
+  "practice": [
+    {
+      "id": "ratio-l-p1",
+      "subSkill": "difference-method",
+      "prompt": "The ratio A:B is 5:8. The difference between them is 24. Find A.",
+      "answerType": "numeric",
+      "correctAnswer": "40",
+      "hints": ["Difference in parts = 3", "3 parts = 24", "1 part = 8", "A = 5 × 8 = 40"],
+      "solutionSteps": ["3 parts = 24", "1 part = 8", "A = 40"]
+    },
+    {
+      "id": "ratio-l-p2",
+      "subSkill": "multi-step",
+      "prompt": "The ratio boys:girls is 3:4. There are 28 girls. How many pupils in total?",
+      "answerType": "numeric",
+      "correctAnswer": "49",
+      "hints": ["4 parts = 28", "1 part = 7", "Total parts = 7", "Total = 49"],
+      "solutionSteps": ["1 part = 7", "Total parts = 7", "Total pupils = 49"]
+    }
+  ],
+  "test": [
+    { "id": "ratio-l-t1", "subSkill": "difference-method", "prompt": "The ratio A:B is 6:11. The difference is 25. Find A.", "answerType": "numeric", "correctAnswer": "30" },
+    { "id": "ratio-l-t2", "subSkill": "multi-step", "prompt": "The ratio red:blue is 2:5. There are 35 blue counters. How many counters in total?", "answerType": "numeric", "correctAnswer": "49" },
+    { "id": "ratio-l-t3", "subSkill": "difference-method", "prompt": "The ratio cats:dogs is 4:9. The difference is 35. How many dogs?", "answerType": "numeric", "correctAnswer": "63" },
+    { "id": "ratio-l-t4", "subSkill": "multi-step", "prompt": "The ratio A:B is 7:3. B = 24. Find A.", "answerType": "numeric", "correctAnswer": "56" },
+    { "id": "ratio-l-t5", "subSkill": "difference-method", "prompt": "The ratio boys:girls is 8:5. The difference is 18. How many girls?", "answerType": "numeric", "correctAnswer": "30" }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "subject": "vr",
+  "topicId": "synonyms",
+  "topicTitle": "Synonyms",
+  "level": "legendary",
+  "intro": {
+    "whatYouWillLearn": [
+      "High-level vocabulary",
+      "Subtle meaning differences",
+      "Exam-style tricky distractors"
+    ],
+    "keyRule": "Be careful of words that look similar but mean something slightly different."
+  },
+  "workedExamples": [
+    {
+      "title": "Example 1",
+      "prompt": "Select the synonym of 'meticulous'.",
+      "steps": ["Meticulous means very careful and precise.", "Closest word is 'thorough'."],
+      "answer": "thorough"
+    }
+  ],
+  "practice": [
+    {
+      "id": "syn-l-p1",
+      "prompt": "Select the synonym of 'exhausted'.",
+      "answerType": "mcq",
+      "choices": ["weary", "excited", "busy", "calm"],
+      "correctAnswer": "weary",
+      "hints": ["Exhausted means very tired."],
+      "solutionSteps": ["Exhausted = weary"]
+    },
+    {
+      "id": "syn-l-p2",
+      "prompt": "Select the synonym of 'conceal'.",
+      "answerType": "mcq",
+      "choices": ["hide", "show", "find", "lose"],
+      "correctAnswer": "hide",
+      "hints": ["Conceal means keep out of sight."],
+      "solutionSteps": ["Conceal = hide"]
+    },
+    {
+      "id": "syn-l-p3",
+      "prompt": "Select the synonym of 'hostile'.",
+      "answerType": "mcq",
+      "choices": ["aggressive", "friendly", "quiet", "happy"],
+      "correctAnswer": "aggressive",
+      "hints": ["Hostile means unfriendly or aggressive."],
+      "solutionSteps": ["Hostile = aggressive"]
+    }
+  ],
+  "test": [
+    { "id": "syn-l-t1", "prompt": "Select the synonym of 'anticipate'.", "answerType": "mcq", "choices": ["expect", "forget", "ignore", "delay"], "correctAnswer": "expect" },
+    { "id": "syn-l-t2", "prompt": "Select the synonym of 'fragile'.", "answerType": "mcq", "choices": ["delicate", "strong", "heavy", "wide"], "correctAnswer": "delicate" },
+    { "id": "syn-l-t3", "prompt": "Select the synonym of 'reveal'.", "answerType": "mcq", "choices": ["disclose", "hide", "avoid", "enter"], "correctAnswer": "disclose" },
+    { "id": "syn-l-t4", "prompt": "Select the synonym of 'ancient'.", "answerType": "mcq", "choices": ["old", "modern", "future", "young"], "correctAnswer": "old" },
+    { "id": "syn-l-t5", "prompt": "Select the synonym of 'hesitate'.", "answerType": "mcq", "choices": ["pause", "run", "jump", "decide"], "correctAnswer": "pause" }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "subject": "nvr",
+  "topicId": "rotations-reflections",
+  "topicTitle": "Rotations & Reflections",
+  "level": "intermediate",
+  "intro": {
+    "whatYouWillLearn": [
+      "Recognising 90°, 180°, 270° rotations",
+      "Identifying vertical vs horizontal reflections"
+    ],
+    "keyRule": "Check carefully: did it turn or flip? And how far?"
+  },
+  "workedExamples": [
+    {
+      "title": "Example 1",
+      "prompt": "Arrow up becomes arrow down.",
+      "steps": ["Turned 180°.", "That is a rotation."],
+      "answer": "180° rotation"
+    }
+  ],
+  "practice": [
+    {
+      "id": "nvr-r-i-p1",
+      "subSkill": "rotation",
+      "prompt": "Arrow left becomes arrow right.",
+      "answerType": "mcq",
+      "choices": ["90° rotation", "180° rotation", "Reflection", "Resize"],
+      "correctAnswer": "180° rotation",
+      "hints": ["Left to right is opposite direction.", "That is 180° turn."],
+      "solutionSteps": ["Opposite direction → 180° rotation"]
+    },
+    {
+      "id": "nvr-r-i-p2",
+      "subSkill": "reflection",
+      "prompt": "A shape flips top to bottom.",
+      "answerType": "mcq",
+      "choices": ["Horizontal reflection", "Vertical reflection", "Rotation", "Stretch"],
+      "correctAnswer": "Horizontal reflection",
+      "hints": ["Flips over a horizontal line.", "So horizontal reflection."],
+      "solutionSteps": ["Flip top-bottom → Horizontal reflection"]
+    }
+  ],
+  "test": [
+    { "id": "nvr-r-i-t1", "subSkill": "rotation", "prompt": "Arrow up becomes arrow left.", "answerType": "mcq", "choices": ["90° anticlockwise", "180°", "Reflection", "Resize"], "correctAnswer": "90° anticlockwise" },
+    { "id": "nvr-r-i-t2", "subSkill": "reflection", "prompt": "Shape flips left to right.", "answerType": "mcq", "choices": ["Vertical reflection", "Horizontal reflection", "Rotation", "Stretch"], "correctAnswer": "Vertical reflection" }
+  ]
+}

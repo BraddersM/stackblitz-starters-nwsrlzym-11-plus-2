@@ -1,0 +1,73 @@
+{
+  "subject": "maths",
+  "topicId": "two-step-word-problems",
+  "topicTitle": "Two-step Word Problems",
+  "level": "advanced",
+  "intro": {
+    "whatYouWillLearn": [
+      "Two-step problems with larger numbers",
+      "Two-step problems with unit conversions",
+      "Problems with remainders (rounding up)"
+    ],
+    "keyRule": "Write the steps in order. If something is shared equally, divide. If it asks ‘how many left’, subtract. Check your answer fits the story."
+  },
+  "workedExamples": [
+    {
+      "title": "Example 1",
+      "prompt": "A coach holds 18 people. 127 people need coaches. How many coaches are needed?",
+      "steps": ["127 ÷ 18 = 7 remainder 1", "Remainder means one more coach is needed → 8"],
+      "answer": "8"
+    },
+    {
+      "title": "Example 2",
+      "prompt": "A rope is 3 m 20 cm long. 85 cm is cut off. How long is left (in cm)?",
+      "steps": ["3 m 20 cm = 320 cm", "320 − 85 = 235 cm"],
+      "answer": "235"
+    }
+  ],
+  "practice": [
+    {
+      "id": "wp-a-p1",
+      "subSkill": "remainder-round-up",
+      "prompt": "95 children are going on a trip. Each minibus holds 12 children. How many minibuses are needed?",
+      "answerType": "numeric",
+      "correctAnswer": "8",
+      "hints": ["Divide 95 by 12.", "95 ÷ 12 = 7 remainder 11", "Remainder means you need 1 more bus → 8"],
+      "solutionSteps": ["95 ÷ 12 = 7 r 11", "Need one more minibus → 8"]
+    },
+    {
+      "id": "wp-a-p2",
+      "subSkill": "unit-conversion",
+      "prompt": "Type the answer (in ml): A bottle holds 2 litres 50 ml. 375 ml is poured out. How much is left?",
+      "answerType": "numeric",
+      "correctAnswer": "1675",
+      "hints": ["Convert 2 litres 50 ml to ml.", "2 litres = 2000 ml, so total = 2050 ml", "2050 − 375 = 1675"],
+      "solutionSteps": ["2 L 50 ml = 2050 ml", "2050 − 375 = 1675 ml"]
+    },
+    {
+      "id": "wp-a-p3",
+      "subSkill": "multi-step-money",
+      "prompt": "A cinema ticket costs £9 and popcorn costs £4. A family buys 5 tickets and 3 popcorns. What is the total cost?",
+      "answerType": "numeric",
+      "correctAnswer": "57",
+      "hints": ["Tickets: 5 × 9", "Popcorn: 3 × 4", "Add the totals"],
+      "solutionSteps": ["Tickets = 5 × 9 = 45", "Popcorn = 3 × 4 = 12", "Total = 45 + 12 = 57"]
+    },
+    {
+      "id": "wp-a-p4",
+      "subSkill": "divide-then-subtract",
+      "prompt": "84 stickers are shared equally between 7 children. Each child gives 5 stickers away. How many stickers does each child have left?",
+      "answerType": "numeric",
+      "correctAnswer": "7",
+      "hints": ["Share equally first.", "84 ÷ 7 = 12", "12 − 5 = 7"],
+      "solutionSteps": ["84 ÷ 7 = 12", "12 − 5 = 7"]
+    }
+  ],
+  "test": [
+    { "id": "wp-a-t1", "subSkill": "remainder-round-up", "prompt": "143 pupils need coaches. Each coach holds 20 pupils. How many coaches are needed?", "answerType": "numeric", "correctAnswer": "8" },
+    { "id": "wp-a-t2", "subSkill": "unit-conversion", "prompt": "Type the answer (in cm): A ribbon is 4 m 30 cm long. 175 cm is cut off. How long is left?", "answerType": "numeric", "correctAnswer": "255" },
+    { "id": "wp-a-t3", "subSkill": "multi-step-money", "prompt": "A book costs £7 and a pen costs £2. Sam buys 6 books and 8 pens. What is the total cost?", "answerType": "numeric", "correctAnswer": "58" },
+    { "id": "wp-a-t4", "subSkill": "divide-then-add", "prompt": "96 sweets are shared between 8 children. Then each child gets 3 more sweets. How many sweets does each child have now?", "answerType": "numeric", "correctAnswer": "15" },
+    { "id": "wp-a-t5", "subSkill": "multi-step", "prompt": "A shop has 240 items. It sells 3/8 of them in the morning. How many items are left?", "answerType": "numeric", "correctAnswer": "150" }
+  ]
+}

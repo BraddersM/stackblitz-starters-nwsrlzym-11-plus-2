@@ -1,0 +1,77 @@
+{
+  "subject": "nvr",
+  "topicId": "rotations-reflections",
+  "topicTitle": "Rotations & Reflections",
+  "level": "advanced",
+  "intro": {
+    "whatYouWillLearn": [
+      "90°, 180°, 270° rotations",
+      "Vertical vs horizontal reflections",
+      "Spotting which transformation happened"
+    ],
+    "keyRule": "Rotation = turn (90/180/270). Reflection = flip (vertical line or horizontal line)."
+  },
+  "workedExamples": [
+    {
+      "title": "Example 1",
+      "prompt": "Arrow up becomes arrow right.",
+      "steps": ["That is a 90° clockwise rotation."],
+      "answer": "90° clockwise"
+    },
+    {
+      "title": "Example 2",
+      "prompt": "A shape flips left-to-right.",
+      "steps": ["That is a reflection in a vertical mirror line."],
+      "answer": "Vertical reflection"
+    }
+  ],
+  "practice": [
+    {
+      "id": "nvr-rr-a-p1",
+      "subSkill": "rotation",
+      "prompt": "Arrow up becomes arrow left. Which transformation is it?",
+      "answerType": "mcq",
+      "choices": ["90° anticlockwise rotation", "90° clockwise rotation", "180° rotation", "Vertical reflection"],
+      "correctAnswer": "90° anticlockwise rotation",
+      "hints": ["Up to left is a quarter turn anticlockwise.", "Not a flip."],
+      "solutionSteps": ["Up → Left is 90° anticlockwise rotation"]
+    },
+    {
+      "id": "nvr-rr-a-p2",
+      "subSkill": "rotation",
+      "prompt": "Arrow right becomes arrow left. Which transformation is it?",
+      "answerType": "mcq",
+      "choices": ["90° rotation", "180° rotation", "Vertical reflection", "Horizontal reflection"],
+      "correctAnswer": "180° rotation",
+      "hints": ["Right to left is opposite direction.", "Opposite direction is a half turn (180°)."],
+      "solutionSteps": ["Right → Left is 180° rotation"]
+    },
+    {
+      "id": "nvr-rr-a-p3",
+      "subSkill": "reflection",
+      "prompt": "A shape flips top-to-bottom. What is this called?",
+      "answerType": "mcq",
+      "choices": ["Vertical reflection", "Horizontal reflection", "90° rotation", "180° rotation"],
+      "correctAnswer": "Horizontal reflection",
+      "hints": ["Top to bottom means a flip over a horizontal line."],
+      "solutionSteps": ["Top-bottom flip → horizontal reflection"]
+    },
+    {
+      "id": "nvr-rr-a-p4",
+      "subSkill": "reflection",
+      "prompt": "A shape flips left-to-right. What is this called?",
+      "answerType": "mcq",
+      "choices": ["Vertical reflection", "Horizontal reflection", "90° rotation", "270° rotation"],
+      "correctAnswer": "Vertical reflection",
+      "hints": ["Left-right flip means mirror line is vertical."],
+      "solutionSteps": ["Left-right flip → vertical reflection"]
+    }
+  ],
+  "test": [
+    { "id": "nvr-rr-a-t1", "subSkill": "rotation", "prompt": "Arrow down becomes arrow right. What transformation is it?", "answerType": "mcq", "choices": ["90° anticlockwise rotation", "90° clockwise rotation", "180° rotation", "Vertical reflection"], "correctAnswer": "90° anticlockwise rotation" },
+    { "id": "nvr-rr-a-t2", "subSkill": "rotation", "prompt": "Arrow left becomes arrow down. What transformation is it?", "answerType": "mcq", "choices": ["90° clockwise rotation", "90° anticlockwise rotation", "180° rotation", "Horizontal reflection"], "correctAnswer": "90° clockwise rotation" },
+    { "id": "nvr-rr-a-t3", "subSkill": "reflection", "prompt": "A letter shape flips left-to-right. What is it?", "answerType": "mcq", "choices": ["Vertical reflection", "Horizontal reflection", "90° rotation", "180° rotation"], "correctAnswer": "Vertical reflection" },
+    { "id": "nvr-rr-a-t4", "subSkill": "reflection", "prompt": "A shape flips top-to-bottom. What is it?", "answerType": "mcq", "choices": ["Horizontal reflection", "Vertical reflection", "270° rotation", "90° rotation"], "correctAnswer": "Horizontal reflection" },
+    { "id": "nvr-rr-a-t5", "subSkill": "rotation", "prompt": "Arrow up becomes arrow down. What transformation is it?", "answerType": "mcq", "choices": ["90° rotation", "180° rotation", "Vertical reflection", "Horizontal reflection"], "correctAnswer": "180° rotation" }
+  ]
+}

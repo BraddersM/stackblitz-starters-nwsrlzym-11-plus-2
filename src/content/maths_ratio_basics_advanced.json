@@ -1,0 +1,58 @@
+{
+  "subject": "maths",
+  "topicId": "ratio-basics",
+  "topicTitle": "Ratio Basics",
+  "level": "advanced",
+  "intro": {
+    "whatYouWillLearn": [
+      "Finding totals from ratios",
+      "Sharing amounts in a ratio",
+      "Solving multi-step ratio problems"
+    ],
+    "keyRule": "Add the ratio parts to get total parts. Divide total amount by total parts to find one part."
+  },
+  "workedExamples": [
+    {
+      "title": "Example 1",
+      "prompt": "The ratio boys:girls is 3:5. There are 40 pupils. How many are boys?",
+      "steps": ["Total parts = 3 + 5 = 8", "1 part = 40 ÷ 8 = 5", "Boys = 3 × 5 = 15"],
+      "answer": "15"
+    }
+  ],
+  "practice": [
+    {
+      "id": "ratio-a-p1",
+      "subSkill": "find-from-total",
+      "prompt": "The ratio red:blue is 4:6. There are 50 counters in total. How many are red?",
+      "answerType": "numeric",
+      "correctAnswer": "20",
+      "hints": ["Total parts = 4 + 6 = 10", "1 part = 50 ÷ 10 = 5", "Red = 4 × 5 = 20"],
+      "solutionSteps": ["Total parts = 10", "1 part = 5", "Red = 20"]
+    },
+    {
+      "id": "ratio-a-p2",
+      "subSkill": "share-in-ratio",
+      "prompt": "Share £84 in the ratio 5:2. What is the larger share?",
+      "answerType": "numeric",
+      "correctAnswer": "60",
+      "hints": ["Total parts = 5 + 2 = 7", "1 part = 84 ÷ 7 = 12", "5 × 12 = 60"],
+      "solutionSteps": ["Total parts = 7", "1 part = 12", "Larger share = 60"]
+    },
+    {
+      "id": "ratio-a-p3",
+      "subSkill": "scale",
+      "prompt": "The ratio A:B is 7:3. If A = 56, find B.",
+      "answerType": "numeric",
+      "correctAnswer": "24",
+      "hints": ["7 parts = 56", "1 part = 56 ÷ 7 = 8", "B = 3 × 8 = 24"],
+      "solutionSteps": ["1 part = 8", "B = 24"]
+    }
+  ],
+  "test": [
+    { "id": "ratio-a-t1", "subSkill": "share-in-ratio", "prompt": "Share 120 in the ratio 2:3. What is the larger share?", "answerType": "numeric", "correctAnswer": "72" },
+    { "id": "ratio-a-t2", "subSkill": "find-from-total", "prompt": "The ratio boys:girls is 5:4. There are 81 pupils. How many are girls?", "answerType": "numeric", "correctAnswer": "36" },
+    { "id": "ratio-a-t3", "subSkill": "scale", "prompt": "Ratio A:B is 9:4. If A = 63, find B.", "answerType": "numeric", "correctAnswer": "28" },
+    { "id": "ratio-a-t4", "subSkill": "share-in-ratio", "prompt": "Share £105 in the ratio 4:3. What is the smaller share?", "answerType": "numeric", "correctAnswer": "45" },
+    { "id": "ratio-a-t5", "subSkill": "find-from-total", "prompt": "The ratio red:blue is 3:7. There are 200 counters. How many are blue?", "answerType": "numeric", "correctAnswer": "140" }
+  ]
+}

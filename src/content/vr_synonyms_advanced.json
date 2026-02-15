@@ -1,0 +1,58 @@
+{
+  "subject": "vr",
+  "topicId": "synonyms",
+  "topicTitle": "Synonyms",
+  "level": "advanced",
+  "intro": {
+    "whatYouWillLearn": [
+      "More advanced vocabulary",
+      "Choosing the closest meaning",
+      "Avoiding near-miss answers"
+    ],
+    "keyRule": "Pick the word closest in meaning — not just similar or related."
+  },
+  "workedExamples": [
+    {
+      "title": "Example 1",
+      "prompt": "Select the synonym of 'generous'.",
+      "steps": ["Generous means giving or kind.", "Closest word is 'charitable'."],
+      "answer": "charitable"
+    }
+  ],
+  "practice": [
+    {
+      "id": "syn-a-p1",
+      "prompt": "Select the synonym of 'scarce'.",
+      "answerType": "mcq",
+      "choices": ["rare", "small", "weak", "empty"],
+      "correctAnswer": "rare",
+      "hints": ["Scarce means not common.", "Rare matches best."],
+      "solutionSteps": ["Scarce = rare"]
+    },
+    {
+      "id": "syn-a-p2",
+      "prompt": "Select the synonym of 'reluctant'.",
+      "answerType": "mcq",
+      "choices": ["unwilling", "happy", "excited", "ready"],
+      "correctAnswer": "unwilling",
+      "hints": ["Reluctant means not wanting to do something."],
+      "solutionSteps": ["Reluctant = unwilling"]
+    },
+    {
+      "id": "syn-a-p3",
+      "prompt": "Select the synonym of 'expand'.",
+      "answerType": "mcq",
+      "choices": ["increase", "reduce", "close", "tighten"],
+      "correctAnswer": "increase",
+      "hints": ["Expand means grow or become bigger."],
+      "solutionSteps": ["Expand = increase"]
+    }
+  ],
+  "test": [
+    { "id": "syn-a-t1", "prompt": "Select the synonym of 'abandon'.", "answerType": "mcq", "choices": ["leave", "stay", "build", "hide"], "correctAnswer": "leave" },
+    { "id": "syn-a-t2", "prompt": "Select the synonym of 'vital'.", "answerType": "mcq", "choices": ["essential", "minor", "quick", "happy"], "correctAnswer": "essential" },
+    { "id": "syn-a-t3", "prompt": "Select the synonym of 'distant'.", "answerType": "mcq", "choices": ["far", "near", "clear", "strong"], "correctAnswer": "far" },
+    { "id": "syn-a-t4", "prompt": "Select the synonym of 'rapid'.", "answerType": "mcq", "choices": ["fast", "slow", "heavy", "loud"], "correctAnswer": "fast" },
+    { "id": "syn-a-t5", "prompt": "Select the synonym of 'fortunate'.", "answerType": "mcq", "choices": ["lucky", "sad", "poor", "weak"], "correctAnswer": "lucky" }
+  ]
+}

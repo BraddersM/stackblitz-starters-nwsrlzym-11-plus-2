@@ -1,0 +1,58 @@
+{
+  "subject": "vr",
+  "topicId": "cloze",
+  "topicTitle": "Cloze",
+  "level": "advanced",
+  "intro": {
+    "whatYouWillLearn": [
+      "Choosing words that fit meaning and grammar",
+      "Using context clues",
+      "Avoiding distractor words"
+    ],
+    "keyRule": "The correct word must fit BOTH the meaning of the sentence and the grammar."
+  },
+  "workedExamples": [
+    {
+      "title": "Example 1",
+      "prompt": "The wind was so strong that it ______ the trees violently.",
+      "steps": ["We need a verb.", "It must show movement.", "‘shook’ fits best."],
+      "answer": "shook"
+    }
+  ],
+  "practice": [
+    {
+      "id": "cloze-a-p1",
+      "prompt": "The scientist carefully recorded her ______ before publishing the results.",
+      "answerType": "mcq",
+      "choices": ["findings", "thinking", "thought", "search"],
+      "correctAnswer": "findings",
+      "hints": ["It relates to results of an experiment.", "Findings fits best."],
+      "solutionSteps": ["Recorded her findings"]
+    },
+    {
+      "id": "cloze-a-p2",
+      "prompt": "The castle stood on a hill, ______ the entire valley below.",
+      "answerType": "mcq",
+      "choices": ["overlooking", "looking", "watching", "seeing"],
+      "correctAnswer": "overlooking",
+      "hints": ["It describes position above something.", "Overlooking fits grammatically."],
+      "solutionSteps": ["Overlooking the valley"]
+    },
+    {
+      "id": "cloze-a-p3",
+      "prompt": "Although he was nervous, he spoke with great ______.",
+      "answerType": "mcq",
+      "choices": ["confidence", "confident", "confuse", "confusing"],
+      "correctAnswer": "confidence",
+      "hints": ["After 'great' we need a noun.", "Confidence is the noun."],
+      "solutionSteps": ["Great confidence"]
+    }
+  ],
+  "test": [
+    { "id": "cloze-a-t1", "prompt": "The journey was long and ______, but they finally arrived.", "answerType": "mcq", "choices": ["exhausting", "exhaust", "exhausted", "exhaustion"], "correctAnswer": "exhausting" },
+    { "id": "cloze-a-t2", "prompt": "She made a quick ______ before the meeting began.", "answerType": "mcq", "choices": ["decision", "decide", "deciding", "decisive"], "correctAnswer": "decision" },
+    { "id": "cloze-a-t3", "prompt": "The teacher asked the class to remain ______ during the exam.", "answerType": "mcq", "choices": ["silent", "silence", "silencing", "silently"], "correctAnswer": "silent" },
+    { "id": "cloze-a-t4", "prompt": "The painting was admired for its ______ detail.", "answerType": "mcq", "choices": ["intricate", "intricacy", "intricately", "intrigued"], "correctAnswer": "intricate" },
+    { "id": "cloze-a-t5", "prompt": "The company hopes to ______ its profits next year.", "answerType": "mcq", "choices": ["increase", "increasing", "increased", "increases"], "correctAnswer": "increase" }
+  ]
+}

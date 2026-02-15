@@ -1,0 +1,58 @@
+{
+  "subject": "vr",
+  "topicId": "cloze",
+  "topicTitle": "Cloze",
+  "level": "legendary",
+  "intro": {
+    "whatYouWillLearn": [
+      "Advanced vocabulary in context",
+      "Grammar precision",
+      "Identifying subtle tone differences"
+    ],
+    "keyRule": "Check tense, word form, and tone carefully before choosing."
+  },
+  "workedExamples": [
+    {
+      "title": "Example 1",
+      "prompt": "The athlete's performance was nothing short of ______.",
+      "steps": ["We need an adjective.", "It must show excellence.", "‘remarkable’ fits best."],
+      "answer": "remarkable"
+    }
+  ],
+  "practice": [
+    {
+      "id": "cloze-l-p1",
+      "prompt": "The manager dealt with the complaint in a calm and ______ manner.",
+      "answerType": "mcq",
+      "choices": ["professional", "profession", "professionally", "professor"],
+      "correctAnswer": "professional",
+      "hints": ["Describes manner.", "Needs an adjective."],
+      "solutionSteps": ["Calm and professional manner"]
+    },
+    {
+      "id": "cloze-l-p2",
+      "prompt": "The evidence was ______ to prove his innocence.",
+      "answerType": "mcq",
+      "choices": ["sufficient", "suffice", "sufficiently", "sufficiency"],
+      "correctAnswer": "sufficient",
+      "hints": ["Describes evidence.", "Needs adjective."],
+      "solutionSteps": ["Evidence was sufficient"]
+    },
+    {
+      "id": "cloze-l-p3",
+      "prompt": "Despite the heavy rain, the match continued ______ interruption.",
+      "answerType": "mcq",
+      "choices": ["without", "with", "within", "withdraw"],
+      "correctAnswer": "without",
+      "hints": ["Rain did not stop it.", "Without interruption."],
+      "solutionSteps": ["Continued without interruption"]
+    }
+  ],
+  "test": [
+    { "id": "cloze-l-t1", "prompt": "The speech was delivered with great ______ and clarity.", "answerType": "mcq", "choices": ["confidence", "confident", "confidently", "confuse"], "correctAnswer": "confidence" },
+    { "id": "cloze-l-t2", "prompt": "Her explanation was both clear and ______.", "answerType": "mcq", "choices": ["concise", "concision", "concisely", "concluding"], "correctAnswer": "concise" },
+    { "id": "cloze-l-t3", "prompt": "The discovery had a ______ impact on the field of science.", "answerType": "mcq", "choices": ["significant", "significance", "significantly", "signify"], "correctAnswer": "significant" },
+    { "id": "cloze-l-t4", "prompt": "He responded quickly and ______ to the emergency.", "answerType": "mcq", "choices": ["efficiently", "efficient", "efficiency", "efficiencies"], "correctAnswer": "efficiently" },
+    { "id": "cloze-l-t5", "prompt": "The novel explores themes of loyalty and ______.", "answerType": "mcq", "choices": ["betrayal", "betray", "betraying", "betrayed"], "correctAnswer": "betrayal" }
+  ]
+}

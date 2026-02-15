@@ -1,0 +1,102 @@
+{
+  "subject": "vr",
+  "topicId": "synonyms",
+  "topicTitle": "Synonyms",
+  "level": "beginner",
+  "intro": {
+    "whatYouWillLearn": [
+      "What a synonym is",
+      "Picking the closest meaning",
+      "Avoiding ‘nearly right’ traps"
+    ],
+    "keyRule": "A synonym means ‘a word that means the same (or nearly the same)’. Pick the closest meaning."
+  },
+  "workedExamples": [
+    {
+      "title": "Example 1",
+      "prompt": "Choose the synonym for HAPPY",
+      "steps": ["Think: happy means glad/cheerful.", "Pick the closest word."],
+      "answer": "glad"
+    },
+    {
+      "title": "Example 2",
+      "prompt": "Choose the synonym for QUICK",
+      "steps": ["Quick means fast.", "Pick ‘fast’ not ‘strong’."],
+      "answer": "fast"
+    }
+  ],
+  "practice": [
+    {
+      "id": "vrs-b-p1",
+      "subSkill": "basic-synonyms",
+      "prompt": "Choose the synonym for BIG",
+      "answerType": "mcq",
+      "choices": ["tiny", "large", "late", "thin"],
+      "correctAnswer": "large",
+      "hints": ["Big means the opposite of small.", "Think: large/huge.", "Large is the closest meaning."],
+      "solutionSteps": ["BIG → LARGE"]
+    },
+    {
+      "id": "vrs-b-p2",
+      "subSkill": "basic-synonyms",
+      "prompt": "Choose the synonym for START",
+      "answerType": "mcq",
+      "choices": ["begin", "finish", "drop", "sleep"],
+      "correctAnswer": "begin",
+      "hints": ["Start means to begin.", "Opposite would be finish.", "So choose begin."],
+      "solutionSteps": ["START → BEGIN"]
+    },
+    {
+      "id": "vrs-b-p3",
+      "subSkill": "basic-synonyms",
+      "prompt": "Choose the synonym for QUIET",
+      "answerType": "mcq",
+      "choices": ["noisy", "silent", "angry", "hungry"],
+      "correctAnswer": "silent",
+      "hints": ["Quiet means not loud.", "Think: silent/calm.", "Silent is closest."],
+      "solutionSteps": ["QUIET → SILENT"]
+    },
+    {
+      "id": "vrs-b-p4",
+      "subSkill": "trap-choices",
+      "prompt": "Choose the synonym for BRAVE",
+      "answerType": "mcq",
+      "choices": ["scared", "bold", "lazy", "messy"],
+      "correctAnswer": "bold",
+      "hints": ["Brave means not scared.", "Think: bold/courageous.", "Bold is closest."],
+      "solutionSteps": ["BRAVE → BOLD"]
+    },
+    {
+      "id": "vrs-b-p5",
+      "subSkill": "basic-synonyms",
+      "prompt": "Choose the synonym for END",
+      "answerType": "mcq",
+      "choices": ["finish", "start", "jump", "carry"],
+      "correctAnswer": "finish",
+      "hints": ["End means finish.", "Opposite would be start.", "So choose finish."],
+      "solutionSteps": ["END → FINISH"]
+    },
+    {
+      "id": "vrs-b-p6",
+      "subSkill": "basic-synonyms",
+      "prompt": "Choose the synonym for FIX",
+      "answerType": "mcq",
+      "choices": ["break", "repair", "hide", "borrow"],
+      "correctAnswer": "repair",
+      "hints": ["Fix means make better again.", "Think: repair.", "Repair is correct."],
+      "solutionSteps": ["FIX → REPAIR"]
+    }
+  ],
+  "test": [
+    { "id": "vrs-b-t1", "subSkill": "basic-synonyms", "prompt": "Choose the synonym for SMALL", "answerType": "mcq", "choices": ["tiny", "tall", "thick", "early"], "correctAnswer": "tiny" },
+    { "id": "vrs-b-t2", "subSkill": "basic-synonyms", "prompt": "Choose the synonym for FAST", "answerType": "mcq", "choices": ["quick", "quiet", "kind", "weak"], "correctAnswer": "quick" },
+    { "id": "vrs-b-t3", "subSkill": "basic-synonyms", "prompt": "Choose the synonym for ANGRY", "answerType": "mcq", "choices": ["sad", "cross", "soft", "safe"], "correctAnswer": "cross" },
+    { "id": "vrs-b-t4", "subSkill": "trap-choices", "prompt": "Choose the synonym for LOOK", "answerType": "mcq", "choices": ["see", "say", "sell", "sit"], "correctAnswer": "see" },
+    { "id": "vrs-b-t5", "subSkill": "basic-synonyms", "prompt": "Choose the synonym for HELP", "answerType": "mcq", "choices": ["assist", "attack", "avoid", "argue"], "correctAnswer": "assist" },
+    { "id": "vrs-b-t6", "subSkill": "basic-synonyms", "prompt": "Choose the synonym for CLEAN", "answerType": "mcq", "choices": ["tidy", "dirty", "deep", "dry"], "correctAnswer": "tidy" },
+    { "id": "vrs-b-t7", "subSkill": "basic-synonyms", "prompt": "Choose the synonym for PUSH", "answerType": "mcq", "choices": ["pull", "shove", "drop", "draw"], "correctAnswer": "shove" },
+    { "id": "vrs-b-t8", "subSkill": "trap-choices", "prompt": "Choose the synonym for HOUSE", "answerType": "mcq", "choices": ["home", "horse", "hose", "hope"], "correctAnswer": "home" },
+    { "id": "vrs-b-t9", "subSkill": "basic-synonyms", "prompt": "Choose the synonym for KIND", "answerType": "mcq", "choices": ["nice", "narrow", "near", "new"], "correctAnswer": "nice" },
+    { "id": "vrs-b-t10", "subSkill": "basic-synonyms", "prompt": "Choose the synonym for STOP", "answerType": "mcq", "choices": ["halt", "hide", "heat", "hope"], "correctAnswer": "halt" }
+  ]
+}

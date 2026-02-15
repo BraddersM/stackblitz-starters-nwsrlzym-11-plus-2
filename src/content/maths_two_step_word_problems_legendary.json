@@ -1,0 +1,58 @@
+{
+  "subject": "maths",
+  "topicId": "two-step-word-problems",
+  "topicTitle": "Two-step Word Problems",
+  "level": "legendary",
+  "intro": {
+    "whatYouWillLearn": [
+      "Harder multi-step problems",
+      "Using fractions/percent-style reasoning inside word problems",
+      "Combining conversion + sharing + leftovers"
+    ],
+    "keyRule": "Translate the story into maths. Do one step at a time, and check each step before moving on."
+  },
+  "workedExamples": [
+    {
+      "title": "Example 1",
+      "prompt": "A hall has 360 seats. 5/6 are filled. Then 40 people leave. How many people are still there?",
+      "steps": ["Filled at first: 360 ÷ 6 = 60, 60 × 5 = 300", "After 40 leave: 300 − 40 = 260"],
+      "answer": "260"
+    }
+  ],
+  "practice": [
+    {
+      "id": "wp-l-p1",
+      "subSkill": "fraction-then-subtract",
+      "prompt": "A warehouse has 480 boxes. 3/5 are shipped. Then 42 more boxes are shipped later. How many boxes are left?",
+      "answerType": "numeric",
+      "correctAnswer": "150",
+      "hints": ["Find 3/5 of 480.", "480 ÷ 5 = 96, 96 × 3 = 288 shipped", "Left after first ship: 480 − 288 = 192, then 192 − 42 = 150"],
+      "solutionSteps": ["480 ÷ 5 = 96", "96 × 3 = 288", "480 − 288 = 192", "192 − 42 = 150"]
+    },
+    {
+      "id": "wp-l-p2",
+      "subSkill": "conversion-and-sharing",
+      "prompt": "Type the answer (in ml): A jug holds 3 litres. It is shared equally into 8 cups. Then 50 ml is spilled from each cup. How much is left in each cup?",
+      "answerType": "numeric",
+      "correctAnswer": "325",
+      "hints": ["3 litres = 3000 ml", "Each cup: 3000 ÷ 8 = 375 ml", "375 − 50 = 325 ml"],
+      "solutionSteps": ["3 L = 3000 ml", "3000 ÷ 8 = 375", "375 − 50 = 325"]
+    },
+    {
+      "id": "wp-l-p3",
+      "subSkill": "remainder-round-up",
+      "prompt": "215 players enter a tournament. Teams have 9 players. How many teams are needed?",
+      "answerType": "numeric",
+      "correctAnswer": "24",
+      "hints": ["Divide 215 by 9.", "215 ÷ 9 = 23 remainder 8", "Remainder means 1 more team → 24"],
+      "solutionSteps": ["215 ÷ 9 = 23 r 8", "Need one more team → 24"]
+    }
+  ],
+  "test": [
+    { "id": "wp-l-t1", "subSkill": "fraction-then-subtract", "prompt": "A library has 600 books. 2/3 are fiction. Then 50 fiction books are borrowed. How many fiction books are left?", "answerType": "numeric", "correctAnswer": "350" },
+    { "id": "wp-l-t2", "subSkill": "conversion-and-sharing", "prompt": "Type the answer (in cm): A rope is 6 m 40 cm long. It is cut into 8 equal pieces. How long is each piece?", "answerType": "numeric", "correctAnswer": "80" },
+    { "id": "wp-l-t3", "subSkill": "remainder-round-up", "prompt": "178 pupils need minibuses. Each minibus holds 14 pupils. How many minibuses are needed?", "answerType": "numeric", "correctAnswer": "13" },
+    { "id": "wp-l-t4", "subSkill": "multi-step-money", "prompt": "A pass costs £12. A ride costs £3. A group buys 7 passes and 18 rides. What is the total cost?", "answerType": "numeric", "correctAnswer": "138" },
+    { "id": "wp-l-t5", "subSkill": "conversion-and-sharing", "prompt": "Type the answer (in ml): 2 litres 400 ml of juice is shared into 6 bottles equally. How much is in each bottle?", "answerType": "numeric", "correctAnswer": "400" }
+  ]
+}

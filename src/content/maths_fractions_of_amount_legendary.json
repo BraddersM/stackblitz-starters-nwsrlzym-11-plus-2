@@ -1,0 +1,49 @@
+{
+  "subject": "maths",
+  "topicId": "fractions-of-an-amount",
+  "topicTitle": "Fractions of an Amount",
+  "level": "legendary",
+  "intro": {
+    "whatYouWillLearn": [
+      "Multi-step fraction problems",
+      "Fractions of totals after changes",
+      "Problem-solving with fractions"
+    ],
+    "keyRule": "Carefully follow each step in order. Sometimes you must find a new total before calculating a fraction."
+  },
+  "workedExamples": [
+    {
+      "title": "Example 1",
+      "prompt": "A class has 120 pupils. 2/3 are girls. How many girls?",
+      "steps": ["120 ÷ 3 = 40", "40 × 2 = 80"],
+      "answer": "80"
+    }
+  ],
+  "practice": [
+    {
+      "id": "mfoa-l-p1",
+      "subSkill": "multi-step",
+      "prompt": "A school has 480 pupils. 3/4 attend sports day. How many attend?",
+      "answerType": "numeric",
+      "correctAnswer": "360",
+      "hints": ["480 ÷ 4 = 120", "120 × 3 = 360"],
+      "solutionSteps": ["480 ÷ 4 = 120", "120 × 3 = 360"]
+    },
+    {
+      "id": "mfoa-l-p2",
+      "subSkill": "two-step",
+      "prompt": "A shop sells 300 apples. 2/5 are green. How many green apples?",
+      "answerType": "numeric",
+      "correctAnswer": "120",
+      "hints": ["300 ÷ 5 = 60", "60 × 2 = 120"],
+      "solutionSteps": ["300 ÷ 5 = 60", "60 × 2 = 120"]
+    }
+  ],
+  "test": [
+    { "id": "mfoa-l-t1", "subSkill": "multi-step", "prompt": "Find 13/15 of 300", "answerType": "numeric", "correctAnswer": "260" },
+    { "id": "mfoa-l-t2", "subSkill": "two-step", "prompt": "A stadium holds 600 seats. 5/6 are filled. How many are filled?", "answerType": "numeric", "correctAnswer": "500" },
+    { "id": "mfoa-l-t3", "subSkill": "larger-numbers", "prompt": "Find 9/16 of 320", "answerType": "numeric", "correctAnswer": "180" },
+    { "id": "mfoa-l-t4", "subSkill": "larger-numbers", "prompt": "Find 14/20 of 500", "answerType": "numeric", "correctAnswer": "350" },
+    { "id": "mfoa-l-t5", "subSkill": "multi-step", "prompt": "Find 17/25 of 250", "answerType": "numeric", "correctAnswer": "170" }
+  ]
+}

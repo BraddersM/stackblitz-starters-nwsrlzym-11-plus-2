@@ -1,0 +1,96 @@
+{
+  "subject": "vr",
+  "topicId": "cloze",
+  "topicTitle": "Cloze (Missing Word)",
+  "level": "beginner",
+  "intro": {
+    "whatYouWillLearn": [
+      "Reading the full sentence first",
+      "Choosing the word that fits meaning and grammar",
+      "Spotting clue words (because, but, so)"
+    ],
+    "keyRule": "Read the whole sentence. Think: what word makes the sentence make sense?"
+  },
+  "workedExamples": [
+    {
+      "title": "Example 1",
+      "prompt": "I wore a coat because it was ______.",
+      "steps": ["Because gives a reason.", "A coat is for cold weather."],
+      "answer": "cold"
+    }
+  ],
+  "practice": [
+    {
+      "id": "vrc-b-p1",
+      "subSkill": "meaning",
+      "prompt": "The dog was very ______, so it drank lots of water.",
+      "answerType": "mcq",
+      "choices": ["thirsty", "tiny", "sleepy", "slow"],
+      "correctAnswer": "thirsty",
+      "hints": ["Drinking lots of water is a clue.", "That usually means thirsty.", "So choose thirsty."],
+      "solutionSteps": ["drank lots of water → thirsty"]
+    },
+    {
+      "id": "vrc-b-p2",
+      "subSkill": "but-contrast",
+      "prompt": "Sam wanted to play outside, but it was ______.",
+      "answerType": "mcq",
+      "choices": ["raining", "smiling", "reading", "drawing"],
+      "correctAnswer": "raining",
+      "hints": ["‘but’ shows a problem.", "Bad weather stops outside play.", "Raining fits best."],
+      "solutionSteps": ["wanted outside + but → raining"]
+    },
+    {
+      "id": "vrc-b-p3",
+      "subSkill": "grammar",
+      "prompt": "Please ______ the door when you leave.",
+      "answerType": "mcq",
+      "choices": ["close", "blue", "quiet", "tall"],
+      "correctAnswer": "close",
+      "hints": ["You do something to a door.", "The verb is close.", "So choose close."],
+      "solutionSteps": ["door → close"]
+    },
+    {
+      "id": "vrc-b-p4",
+      "subSkill": "meaning",
+      "prompt": "The baby began to ______ when it was tired.",
+      "answerType": "mcq",
+      "choices": ["cry", "fly", "dry", "try"],
+      "correctAnswer": "cry",
+      "hints": ["Babies do this when tired.", "Cry makes sense.", "So choose cry."],
+      "solutionSteps": ["baby + tired → cry"]
+    },
+    {
+      "id": "vrc-b-p5",
+      "subSkill": "so-result",
+      "prompt": "It was dark, so I turned on the ______.",
+      "answerType": "mcq",
+      "choices": ["light", "kite", "bike", "sight"],
+      "correctAnswer": "light",
+      "hints": ["‘so’ shows a result.", "When dark, you turn on a light.", "Light fits best."],
+      "solutionSteps": ["dark → turn on light"]
+    },
+    {
+      "id": "vrc-b-p6",
+      "subSkill": "grammar",
+      "prompt": "We ______ to the park yesterday.",
+      "answerType": "mcq",
+      "choices": ["went", "go", "going", "gone"],
+      "correctAnswer": "went",
+      "hints": ["Yesterday means past tense.", "Past of go is went.", "So choose went."],
+      "solutionSteps": ["yesterday → went"]
+    }
+  ],
+  "test": [
+    { "id": "vrc-b-t1", "subSkill": "meaning", "prompt": "The soup was too ______, so I blew on it.", "answerType": "mcq", "choices": ["hot", "sad", "short", "late"], "correctAnswer": "hot" },
+    { "id": "vrc-b-t2", "subSkill": "grammar", "prompt": "Mina ______ her homework last night.", "answerType": "mcq", "choices": ["did", "do", "does", "done"], "correctAnswer": "did" },
+    { "id": "vrc-b-t3", "subSkill": "but-contrast", "prompt": "I like apples, but I don’t like ______.", "answerType": "mcq", "choices": ["pears", "eating", "happy", "quickly"], "correctAnswer": "pears" },
+    { "id": "vrc-b-t4", "subSkill": "meaning", "prompt": "The cat jumped onto the ______.", "answerType": "mcq", "choices": ["chair", "fair", "hair", "stair"], "correctAnswer": "chair" },
+    { "id": "vrc-b-t5", "subSkill": "so-result", "prompt": "It was windy, so the kite flew ______.", "answerType": "mcq", "choices": ["high", "slow", "soft", "small"], "correctAnswer": "high" },
+    { "id": "vrc-b-t6", "subSkill": "grammar", "prompt": "We will ______ dinner at 6 o’clock.", "answerType": "mcq", "choices": ["eat", "ate", "eaten", "eats"], "correctAnswer": "eat" },
+    { "id": "vrc-b-t7", "subSkill": "meaning", "prompt": "The boy felt ______ after he won.", "answerType": "mcq", "choices": ["proud", "round", "loud", "cloud"], "correctAnswer": "proud" },
+    { "id": "vrc-b-t8", "subSkill": "meaning", "prompt": "Please ______ your name at the top.", "answerType": "mcq", "choices": ["write", "white", "while", "wheel"], "correctAnswer": "write" },
+    { "id": "vrc-b-t9", "subSkill": "grammar", "prompt": "The birds are ______ in the sky.", "answerType": "mcq", "choices": ["flying", "fly", "flew", "flown"], "correctAnswer": "flying" },
+    { "id": "vrc-b-t10", "subSkill": "meaning", "prompt": "I was late because I ______ the bus.", "answerType": "mcq", "choices": ["missed", "mixed", "mended", "moved"], "correctAnswer": "missed" }
+  ]
+}

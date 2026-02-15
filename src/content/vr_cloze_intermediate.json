@@ -1,0 +1,96 @@
+{
+  "subject": "vr",
+  "topicId": "cloze",
+  "topicTitle": "Cloze (Missing Word)",
+  "level": "intermediate",
+  "intro": {
+    "whatYouWillLearn": [
+      "Using context clues across the whole sentence",
+      "Choosing words that fit grammar and meaning",
+      "Handling slightly harder vocabulary"
+    ],
+    "keyRule": "Check both meaning and grammar. If two choices seem possible, reread the sentence and look for a clue word."
+  },
+  "workedExamples": [
+    {
+      "title": "Example 1",
+      "prompt": "Although it was raining, we decided to ______ the walk.",
+      "steps": ["Although shows contrast.", "You can still continue a walk."],
+      "answer": "continue"
+    }
+  ],
+  "practice": [
+    {
+      "id": "vrc-i-p1",
+      "subSkill": "contrast",
+      "prompt": "Although the puzzle was tricky, Ava managed to ______ it.",
+      "answerType": "mcq",
+      "choices": ["solve", "sell", "spill", "sink"],
+      "correctAnswer": "solve",
+      "hints": ["Although shows it was hard but succeeded.", "Managed to means succeeded.", "Solve fits best."],
+      "solutionSteps": ["managed to → solve"]
+    },
+    {
+      "id": "vrc-i-p2",
+      "subSkill": "cause",
+      "prompt": "Leo was exhausted because he had ______ all day.",
+      "answerType": "mcq",
+      "choices": ["worked", "waited", "whispered", "wondered"],
+      "correctAnswer": "worked",
+      "hints": ["Exhausted needs a reason.", "All day doing something tiring.", "Worked fits."],
+      "solutionSteps": ["exhausted + all day → worked"]
+    },
+    {
+      "id": "vrc-i-p3",
+      "subSkill": "precision",
+      "prompt": "The instructions were clear, so we could ______ quickly.",
+      "answerType": "mcq",
+      "choices": ["begin", "bend", "bring", "blink"],
+      "correctAnswer": "begin",
+      "hints": ["Clear instructions help you start.", "Begin means start.", "Begin fits best."],
+      "solutionSteps": ["instructions clear → begin"]
+    },
+    {
+      "id": "vrc-i-p4",
+      "subSkill": "meaning",
+      "prompt": "The comedian was so funny that the audience burst out ______.",
+      "answerType": "mcq",
+      "choices": ["laughing", "leaking", "leaping", "leading"],
+      "correctAnswer": "laughing",
+      "hints": ["Comedian → funny.", "Audience burst out laughing.", "Laughing is correct."],
+      "solutionSteps": ["funny → laughing"]
+    },
+    {
+      "id": "vrc-i-p5",
+      "subSkill": "grammar",
+      "prompt": "If you ______ the rope too hard, it might snap.",
+      "answerType": "mcq",
+      "choices": ["pull", "pale", "pack", "pass"],
+      "correctAnswer": "pull",
+      "hints": ["You do this to a rope.", "Pulling too hard can snap it.", "Pull fits."],
+      "solutionSteps": ["rope + too hard → pull"]
+    },
+    {
+      "id": "vrc-i-p6",
+      "subSkill": "meaning",
+      "prompt": "The kitten crept ______ so it would not wake anyone.",
+      "answerType": "mcq",
+      "choices": ["quietly", "quickly", "kindly", "closely"],
+      "correctAnswer": "quietly",
+      "hints": ["Not wake anyone is the clue.", "That means quietly.", "Quietly fits best."],
+      "solutionSteps": ["not wake → quietly"]
+    }
+  ],
+  "test": [
+    { "id": "vrc-i-t1", "subSkill": "meaning", "prompt": "The storm grew worse, so we took ______ indoors.", "answerType": "mcq", "choices": ["shelter", "silver", "shadow", "shiver"], "correctAnswer": "shelter" },
+    { "id": "vrc-i-t2", "subSkill": "grammar", "prompt": "If you had listened, you ______ have understood.", "answerType": "mcq", "choices": ["would", "wood", "wild", "wide"], "correctAnswer": "would" },
+    { "id": "vrc-i-t3", "subSkill": "contrast", "prompt": "Even though it was late, Mia stayed ______ to finish.", "answerType": "mcq", "choices": ["awake", "aside", "alone", "around"], "correctAnswer": "awake" },
+    { "id": "vrc-i-t4", "subSkill": "meaning", "prompt": "The door was stuck, so we had to ______ it open.", "answerType": "mcq", "choices": ["force", "face", "fade", "fetch"], "correctAnswer": "force" },
+    { "id": "vrc-i-t5", "subSkill": "meaning", "prompt": "The teacher asked us to ______ our work carefully.", "answerType": "mcq", "choices": ["check", "chase", "cheer", "chew"], "correctAnswer": "check" },
+    { "id": "vrc-i-t6", "subSkill": "meaning", "prompt": "The map was confusing, so we ______ directions.", "answerType": "mcq", "choices": ["asked for", "asked off", "asked up", "asked in"], "correctAnswer": "asked for" },
+    { "id": "vrc-i-t7", "subSkill": "grammar", "prompt": "The birds had ______ before we arrived.", "answerType": "mcq", "choices": ["left", "leave", "leaves", "leaving"], "correctAnswer": "left" },
+    { "id": "vrc-i-t8", "subSkill": "meaning", "prompt": "The boy felt ______ when he lost the race.", "answerType": "mcq", "choices": ["disappointed", "delighted", "decorated", "decided"], "correctAnswer": "disappointed" },
+    { "id": "vrc-i-t9", "subSkill": "meaning", "prompt": "The scientist made a careful ______ in her notebook.", "answerType": "mcq", "choices": ["note", "knot", "net", "nut"], "correctAnswer": "note" },
+    { "id": "vrc-i-t10", "subSkill": "meaning", "prompt": "Because the path was muddy, we walked ______.", "answerType": "mcq", "choices": ["slowly", "softly", "sadly", "safely"], "correctAnswer": "slowly" }
+  ]
+}

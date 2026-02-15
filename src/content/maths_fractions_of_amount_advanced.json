@@ -1,0 +1,64 @@
+{
+  "subject": "maths",
+  "topicId": "fractions-of-an-amount",
+  "topicTitle": "Fractions of an Amount",
+  "level": "advanced",
+  "intro": {
+    "whatYouWillLearn": [
+      "Fractions of larger numbers",
+      "Fractions involving mixed numbers",
+      "Multi-step fraction word problems"
+    ],
+    "keyRule": "Divide by the denominator, multiply by the numerator. For word problems, calculate carefully step by step."
+  },
+  "workedExamples": [
+    {
+      "title": "Example 1",
+      "prompt": "Find 7/8 of 96",
+      "steps": ["96 ÷ 8 = 12", "12 × 7 = 84"],
+      "answer": "84"
+    },
+    {
+      "title": "Example 2",
+      "prompt": "Find 3/5 of 250",
+      "steps": ["250 ÷ 5 = 50", "50 × 3 = 150"],
+      "answer": "150"
+    }
+  ],
+  "practice": [
+    {
+      "id": "mfoa-a-p1",
+      "subSkill": "larger-numbers",
+      "prompt": "Find 9/10 of 180",
+      "answerType": "numeric",
+      "correctAnswer": "162",
+      "hints": ["Divide 180 by 10 first.", "180 ÷ 10 = 18", "18 × 9 = 162"],
+      "solutionSteps": ["180 ÷ 10 = 18", "18 × 9 = 162"]
+    },
+    {
+      "id": "mfoa-a-p2",
+      "subSkill": "word-problem",
+      "prompt": "There are 240 students. 5/6 are present. How many students are present?",
+      "answerType": "numeric",
+      "correctAnswer": "200",
+      "hints": ["Divide by 6 first.", "240 ÷ 6 = 40", "40 × 5 = 200"],
+      "solutionSteps": ["240 ÷ 6 = 40", "40 × 5 = 200"]
+    },
+    {
+      "id": "mfoa-a-p3",
+      "subSkill": "mixed-step",
+      "prompt": "Find 4/7 of 210",
+      "answerType": "numeric",
+      "correctAnswer": "120",
+      "hints": ["210 ÷ 7 = 30", "30 × 4 = 120"],
+      "solutionSteps": ["210 ÷ 7 = 30", "30 × 4 = 120"]
+    }
+  ],
+  "test": [
+    { "id": "mfoa-a-t1", "subSkill": "larger-numbers", "prompt": "Find 11/12 of 144", "answerType": "numeric", "correctAnswer": "132" },
+    { "id": "mfoa-a-t2", "subSkill": "word-problem", "prompt": "A factory makes 360 toys. 3/4 are exported. How many are exported?", "answerType": "numeric", "correctAnswer": "270" },
+    { "id": "mfoa-a-t3", "subSkill": "larger-numbers", "prompt": "Find 5/9 of 225", "answerType": "numeric", "correctAnswer": "125" },
+    { "id": "mfoa-a-t4", "subSkill": "mixed-step", "prompt": "Find 7/8 of 128", "answerType": "numeric", "correctAnswer": "112" },
+    { "id": "mfoa-a-t5", "subSkill": "larger-numbers", "prompt": "Find 6/11 of 242", "answerType": "numeric", "correctAnswer": "132" }
+  ]
+}

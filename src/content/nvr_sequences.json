@@ -1,0 +1,102 @@
+{
+  "subject": "nvr",
+  "topicId": "sequences",
+  "topicTitle": "Shape Sequences",
+  "level": "beginner",
+  "intro": {
+    "whatYouWillLearn": [
+      "Spotting repeating patterns",
+      "Finding the rule in a sequence",
+      "Predicting the next shape"
+    ],
+    "keyRule": "Look at what changes each time. Does it rotate? Add lines? Change shading?"
+  },
+  "workedExamples": [
+    {
+      "title": "Example 1",
+      "prompt": "Circle, Square, Circle, Square, ____",
+      "steps": ["Pattern repeats every 2 shapes.", "Circle → Square → Circle → Square → Circle"],
+      "answer": "Circle"
+    },
+    {
+      "title": "Example 2",
+      "prompt": "1 line, 2 lines, 3 lines, ____",
+      "steps": ["Each time one line is added.", "Next must have 4 lines."],
+      "answer": "4 lines"
+    }
+  ],
+  "practice": [
+    {
+      "id": "nvr-s-b-p1",
+      "subSkill": "repeating-pattern",
+      "prompt": "Triangle, Square, Triangle, Square, ____",
+      "answerType": "mcq",
+      "choices": ["Triangle", "Circle", "Rectangle", "Pentagon"],
+      "correctAnswer": "Triangle",
+      "hints": ["It repeats every 2 shapes.", "Triangle comes after Square.", "So answer is Triangle."],
+      "solutionSteps": ["Repeats every 2 → Triangle"]
+    },
+    {
+      "id": "nvr-s-b-p2",
+      "subSkill": "increasing-count",
+      "prompt": "1 star, 2 stars, 3 stars, ____",
+      "answerType": "mcq",
+      "choices": ["2 stars", "3 stars", "4 stars", "5 stars"],
+      "correctAnswer": "4 stars",
+      "hints": ["Count is increasing by 1.", "Next after 3 is 4.", "So 4 stars."],
+      "solutionSteps": ["+1 each time → 4"]
+    },
+    {
+      "id": "nvr-s-b-p3",
+      "subSkill": "alternating-pattern",
+      "prompt": "Black circle, White circle, Black circle, ____",
+      "answerType": "mcq",
+      "choices": ["Black circle", "White circle", "Grey circle", "Square"],
+      "correctAnswer": "White circle",
+      "hints": ["Colour alternates.", "Black → White → Black → White", "So White circle."],
+      "solutionSteps": ["Alternating colour → White"]
+    },
+    {
+      "id": "nvr-s-b-p4",
+      "subSkill": "rotation",
+      "prompt": "Arrow pointing up, Arrow pointing right, Arrow pointing down, ____",
+      "answerType": "mcq",
+      "choices": ["Up", "Left", "Right", "Down"],
+      "correctAnswer": "Left",
+      "hints": ["Arrow rotates 90° clockwise.", "Up → Right → Down → Left", "So Left."],
+      "solutionSteps": ["90° clockwise → Left"]
+    },
+    {
+      "id": "nvr-s-b-p5",
+      "subSkill": "count-pattern",
+      "prompt": "2 dots, 4 dots, 6 dots, ____",
+      "answerType": "mcq",
+      "choices": ["7 dots", "8 dots", "9 dots", "10 dots"],
+      "correctAnswer": "8 dots",
+      "hints": ["Dots increase by 2.", "6 + 2 = 8", "So 8 dots."],
+      "solutionSteps": ["+2 each time → 8"]
+    },
+    {
+      "id": "nvr-s-b-p6",
+      "subSkill": "alternating-pattern",
+      "prompt": "Small square, Large square, Small square, ____",
+      "answerType": "mcq",
+      "choices": ["Small square", "Large square", "Circle", "Triangle"],
+      "correctAnswer": "Large square",
+      "hints": ["Size alternates.", "Small → Large → Small → Large", "So Large."],
+      "solutionSteps": ["Alternating size → Large"]
+    }
+  ],
+  "test": [
+    { "id": "nvr-s-b-t1", "subSkill": "repeating-pattern", "prompt": "Circle, Triangle, Circle, Triangle, ____", "answerType": "mcq", "choices": ["Circle", "Square", "Triangle", "Star"], "correctAnswer": "Circle" },
+    { "id": "nvr-s-b-t2", "subSkill": "count-pattern", "prompt": "3 lines, 6 lines, 9 lines, ____", "answerType": "mcq", "choices": ["10", "11", "12", "13"], "correctAnswer": "12" },
+    { "id": "nvr-s-b-t3", "subSkill": "alternating-pattern", "prompt": "Black, White, Black, ____", "answerType": "mcq", "choices": ["White", "Black", "Grey", "Blue"], "correctAnswer": "White" },
+    { "id": "nvr-s-b-t4", "subSkill": "rotation", "prompt": "Up, Right, Down, ____", "answerType": "mcq", "choices": ["Left", "Up", "Right", "Down"], "correctAnswer": "Left" },
+    { "id": "nvr-s-b-t5", "subSkill": "count-pattern", "prompt": "5 dots, 10 dots, 15 dots, ____", "answerType": "mcq", "choices": ["18", "20", "22", "25"], "correctAnswer": "20" },
+    { "id": "nvr-s-b-t6", "subSkill": "alternating-pattern", "prompt": "Tall, Short, Tall, ____", "answerType": "mcq", "choices": ["Tall", "Short", "Wide", "Thin"], "correctAnswer": "Short" },
+    { "id": "nvr-s-b-t7", "subSkill": "count-pattern", "prompt": "1 square, 3 squares, 5 squares, ____", "answerType": "mcq", "choices": ["6", "7", "8", "9"], "correctAnswer": "7" },
+    { "id": "nvr-s-b-t8", "subSkill": "rotation", "prompt": "Right, Down, Left, ____", "answerType": "mcq", "choices": ["Up", "Right", "Left", "Down"], "correctAnswer": "Up" },
+    { "id": "nvr-s-b-t9", "subSkill": "repeating-pattern", "prompt": "A, B, A, B, ____", "answerType": "mcq", "choices": ["A", "C", "B", "D"], "correctAnswer": "A" },
+    { "id": "nvr-s-b-t10", "subSkill": "count-pattern", "prompt": "2, 4, 6, ____", "answerType": "mcq", "choices": ["7", "8", "9", "10"], "correctAnswer": "8" }
+  ]
+}

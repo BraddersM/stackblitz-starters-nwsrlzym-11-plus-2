@@ -1,0 +1,69 @@
+{
+  "subject": "nvr",
+  "topicId": "sequences",
+  "topicTitle": "Shape Sequences",
+  "level": "legendary",
+  "intro": {
+    "whatYouWillLearn": [
+      "Multi-rule sequences",
+      "Hidden mathematical patterns",
+      "Grouped repeating structures"
+    ],
+    "keyRule": "Look for patterns inside patterns. Some sequences have two independent rules running together."
+  },
+  "workedExamples": [
+    {
+      "title": "Example 1",
+      "prompt": "1 square, 2 squares, 4 squares, 7 squares, ____",
+      "steps": [
+        "Numbers increase by +1, +2, +3.",
+        "Next increase is +4.",
+        "7 + 4 = 11."
+      ],
+      "answer": "11 squares"
+    }
+  ],
+  "practice": [
+    {
+      "id": "nvr-s-l-p1",
+      "prompt": "White triangle (1), Black triangle (2), White triangle (4), Black triangle (8), ____",
+      "answerType": "mcq",
+      "choices": [
+        "White triangle (16)",
+        "Black triangle (12)",
+        "White triangle (12)",
+        "Black triangle (16)"
+      ],
+      "correctAnswer": "White triangle (16)",
+      "hints": [
+        "Numbers double.",
+        "Colour alternates."
+      ],
+      "solutionSteps": [
+        "1 → 2 → 4 → 8 → 16",
+        "Colour flips each time."
+      ]
+    },
+    {
+      "id": "nvr-s-l-p2",
+      "prompt": "2 lines, 5 lines, 9 lines, 14 lines, ____",
+      "answerType": "mcq",
+      "choices": ["18", "19", "20", "21"],
+      "correctAnswer": "20",
+      "hints": [
+        "Increases by +3, +4, +5.",
+        "Next increase is +6."
+      ],
+      "solutionSteps": [
+        "14 + 6 = 20"
+      ]
+    }
+  ],
+  "test": [
+    { "id": "nvr-s-l-t1", "prompt": "3, 7, 14, 26, ____", "answerType": "mcq", "choices": ["40", "44", "48", "52"], "correctAnswer": "44" },
+    { "id": "nvr-s-l-t2", "prompt": "Square, 2 circles, 3 squares, 4 circles, ____", "answerType": "mcq", "choices": ["5 squares", "5 circles", "6 squares", "6 circles"], "correctAnswer": "5 squares" },
+    { "id": "nvr-s-l-t3", "prompt": "Arrow up, Arrow right, Arrow down, Arrow left, Arrow up, Arrow right, Arrow down, ____", "answerType": "mcq", "choices": ["Arrow left", "Arrow up", "Arrow right", "Arrow down"], "correctAnswer": "Arrow left" },
+    { "id": "nvr-s-l-t4", "prompt": "1 star, 3 stars, 6 stars, 10 stars, ____", "answerType": "mcq", "choices": ["13", "14", "15", "16"], "correctAnswer": "15" },
+    { "id": "nvr-s-l-t5", "prompt": "Black circle (1), White square (3), Black triangle (6), White circle (10), ____", "answerType": "mcq", "choices": ["Black square (15)", "White square (15)", "Black square (14)", "White triangle (15)"], "correctAnswer": "Black square (15)" }
+  ]
+}

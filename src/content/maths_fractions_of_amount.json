@@ -1,0 +1,102 @@
+{
+  "subject": "maths",
+  "topicId": "fractions-of-an-amount",
+  "topicTitle": "Fractions of an Amount",
+  "level": "beginner",
+  "intro": {
+    "whatYouWillLearn": [
+      "How to find a fraction of a number",
+      "The rule: divide by the bottom, multiply by the top",
+      "Spotting common mistakes"
+    ],
+    "keyRule": "To find a fraction of an amount: divide by the denominator (bottom), then multiply by the numerator (top)."
+  },
+  "workedExamples": [
+    {
+      "title": "Example 1",
+      "prompt": "Find 1/5 of 30",
+      "steps": ["Divide 30 by 5 = 6", "Multiply by 1 = 6"],
+      "answer": "6"
+    },
+    {
+      "title": "Example 2",
+      "prompt": "Find 3/8 of 40",
+      "steps": ["Divide 40 by 8 = 5", "Multiply 5 by 3 = 15"],
+      "answer": "15"
+    }
+  ],
+  "practice": [
+    {
+      "id": "mfoa-b-p1",
+      "subSkill": "divide-then-multiply",
+      "prompt": "Find 1/2 of 24",
+      "answerType": "mcq",
+      "choices": ["10", "12", "14", "16"],
+      "correctAnswer": "12",
+      "hints": ["What number do you divide by?", "Divide 24 by 2 first.", "24 ÷ 2 = 12."],
+      "solutionSteps": ["Divide 24 by 2 = 12", "Multiply by 1 = 12"]
+    },
+    {
+      "id": "mfoa-b-p2",
+      "subSkill": "divide-then-multiply",
+      "prompt": "Find 1/3 of 21",
+      "answerType": "mcq",
+      "choices": ["6", "7", "8", "9"],
+      "correctAnswer": "7",
+      "hints": ["The bottom number tells you what to divide by.", "Divide 21 by 3.", "21 ÷ 3 = 7."],
+      "solutionSteps": ["Divide 21 by 3 = 7", "Multiply by 1 = 7"]
+    },
+    {
+      "id": "mfoa-b-p3",
+      "subSkill": "numerator-greater-than-1",
+      "prompt": "Find 2/5 of 30",
+      "answerType": "mcq",
+      "choices": ["10", "12", "15", "20"],
+      "correctAnswer": "12",
+      "hints": ["Divide by 5 first.", "30 ÷ 5 = 6.", "Now multiply 6 by 2."],
+      "solutionSteps": ["30 ÷ 5 = 6", "6 × 2 = 12"]
+    },
+    {
+      "id": "mfoa-b-p4",
+      "subSkill": "numerator-greater-than-1",
+      "prompt": "Find 3/4 of 32",
+      "answerType": "mcq",
+      "choices": ["20", "22", "24", "28"],
+      "correctAnswer": "24",
+      "hints": ["Divide by 4 first.", "32 ÷ 4 = 8.", "Multiply 8 by 3."],
+      "solutionSteps": ["32 ÷ 4 = 8", "8 × 3 = 24"]
+    },
+    {
+      "id": "mfoa-b-p5",
+      "subSkill": "tenth-fractions",
+      "prompt": "Find 3/10 of 50",
+      "answerType": "mcq",
+      "choices": ["10", "12", "15", "20"],
+      "correctAnswer": "15",
+      "hints": ["Divide by 10 first.", "50 ÷ 10 = 5.", "Multiply 5 by 3."],
+      "solutionSteps": ["50 ÷ 10 = 5", "5 × 3 = 15"]
+    },
+    {
+      "id": "mfoa-b-p6",
+      "subSkill": "sixths",
+      "prompt": "Find 5/6 of 42",
+      "answerType": "mcq",
+      "choices": ["30", "32", "35", "40"],
+      "correctAnswer": "35",
+      "hints": ["Divide by 6 first.", "42 ÷ 6 = 7.", "Multiply 7 by 5."],
+      "solutionSteps": ["42 ÷ 6 = 7", "7 × 5 = 35"]
+    }
+  ],
+  "test": [
+    { "id": "mfoa-b-t1", "subSkill": "halves", "prompt": "Find 1/2 of 26", "answerType": "mcq", "choices": ["11", "12", "13", "14"], "correctAnswer": "13" },
+    { "id": "mfoa-b-t2", "subSkill": "thirds", "prompt": "Find 1/3 of 27", "answerType": "mcq", "choices": ["7", "8", "9", "10"], "correctAnswer": "9" },
+    { "id": "mfoa-b-t3", "subSkill": "quarters", "prompt": "Find 1/4 of 28", "answerType": "mcq", "choices": ["6", "7", "8", "9"], "correctAnswer": "7" },
+    { "id": "mfoa-b-t4", "subSkill": "fifths", "prompt": "Find 2/5 of 25", "answerType": "mcq", "choices": ["8", "9", "10", "12"], "correctAnswer": "10" },
+    { "id": "mfoa-b-t5", "subSkill": "tenths", "prompt": "Find 1/10 of 70", "answerType": "mcq", "choices": ["5", "6", "7", "8"], "correctAnswer": "7" },
+    { "id": "mfoa-b-t6", "subSkill": "quarters", "prompt": "Find 3/4 of 20", "answerType": "mcq", "choices": ["12", "15", "16", "18"], "correctAnswer": "15" },
+    { "id": "mfoa-b-t7", "subSkill": "sixths", "prompt": "Find 1/6 of 48", "answerType": "mcq", "choices": ["6", "7", "8", "9"], "correctAnswer": "8" },
+    { "id": "mfoa-b-t8", "subSkill": "eighths", "prompt": "Find 7/8 of 64", "answerType": "mcq", "choices": ["49", "54", "56", "60"], "correctAnswer": "56" },
+    { "id": "mfoa-b-t9", "subSkill": "thirds", "prompt": "Find 2/3 of 30", "answerType": "mcq", "choices": ["18", "20", "22", "24"], "correctAnswer": "20" },
+    { "id": "mfoa-b-t10", "subSkill": "fifths", "prompt": "Find 4/5 of 35", "answerType": "mcq", "choices": ["24", "26", "28", "30"], "correctAnswer": "28" }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "subject": "maths",
+  "topicId": "fractions-of-an-amount",
+  "topicTitle": "Fractions of an Amount",
+  "level": "intermediate",
+  "intro": {
+    "whatYouWillLearn": [
+      "Finding fractions of amounts with trickier numbers",
+      "Solving simple word problems using fractions",
+      "Checking your answer makes sense"
+    ],
+    "keyRule": "Divide by the denominator, then multiply by the numerator."
+  },
+  "workedExamples": [
+    {
+      "title": "Example 1",
+      "prompt": "Find 5/6 of 54",
+      "steps": ["54 ÷ 6 = 9", "9 × 5 = 45"],
+      "answer": "45"
+    },
+    {
+      "title": "Example 2",
+      "prompt": "Find 2/9 of 72",
+      "steps": ["72 ÷ 9 = 8", "8 × 2 = 16"],
+      "answer": "16"
+    }
+  ],
+  "practice": [
+    {
+      "id": "mfoa-i-p1",
+      "subSkill": "word-problem",
+      "prompt": "There are 48 sweets. 3/4 are strawberry. How many are strawberry?",
+      "answerType": "mcq",
+      "choices": ["24", "30", "36", "40"],
+      "correctAnswer": "36",
+      "hints": ["Divide 48 by 4 first.", "48 ÷ 4 = 12", "12 × 3 = 36"],
+      "solutionSteps": ["48 ÷ 4 = 12", "12 × 3 = 36"]
+    },
+    {
+      "id": "mfoa-i-p2",
+      "subSkill": "numeric-input",
+      "prompt": "Type the answer: Find 3/7 of 63",
+      "answerType": "numeric",
+      "correctAnswer": "27",
+      "hints": ["Divide by 7 first.", "63 ÷ 7 = 9", "9 × 3 = 27"],
+      "solutionSteps": ["63 ÷ 7 = 9", "9 × 3 = 27"]
+    }
+  ],
+  "test": [
+    {
+      "id": "mfoa-i-t1",
+      "subSkill": "mixed",
+      "prompt": "Find 4/9 of 81",
+      "answerType": "mcq",
+      "choices": ["32", "36", "40", "44"],
+      "correctAnswer": "36"
+    },
+    {
+      "id": "mfoa-i-t2",
+      "subSkill": "numeric-input",
+      "prompt": "Type the answer: Find 7/10 of 90",
+      "answerType": "numeric",
+      "correctAnswer": "63"
+    }
+  ]
+}

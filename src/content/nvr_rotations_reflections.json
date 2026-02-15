@@ -1,0 +1,48 @@
+{
+  "subject": "nvr",
+  "topicId": "rotations-reflections",
+  "topicTitle": "Rotations & Reflections",
+  "level": "beginner",
+  "intro": {
+    "whatYouWillLearn": [
+      "Recognising rotations",
+      "Recognising mirror reflections",
+      "Spotting flipped shapes"
+    ],
+    "keyRule": "Rotation = turned. Reflection = flipped like a mirror."
+  },
+  "workedExamples": [
+    {
+      "title": "Example 1",
+      "prompt": "An arrow pointing right becomes an arrow pointing up.",
+      "steps": ["That is a 90° rotation anticlockwise."],
+      "answer": "Rotation"
+    }
+  ],
+  "practice": [
+    {
+      "id": "nvr-r-b-p1",
+      "subSkill": "rotation",
+      "prompt": "An arrow pointing up becomes arrow pointing right. What happened?",
+      "answerType": "mcq",
+      "choices": ["Rotation", "Reflection", "Nothing", "Stretch"],
+      "correctAnswer": "Rotation",
+      "hints": ["Shape turned.", "Not flipped.", "So rotation."],
+      "solutionSteps": ["Turned → Rotation"]
+    },
+    {
+      "id": "nvr-r-b-p2",
+      "subSkill": "reflection",
+      "prompt": "A letter ‘b’ becomes a mirror image. What happened?",
+      "answerType": "mcq",
+      "choices": ["Rotation", "Reflection", "Resize", "Move"],
+      "correctAnswer": "Reflection",
+      "hints": ["Mirror image is a flip.", "Flip = reflection."],
+      "solutionSteps": ["Mirror flip → Reflection"]
+    }
+  ],
+  "test": [
+    { "id": "nvr-r-b-t1", "subSkill": "rotation", "prompt": "Right arrow becomes down arrow. What happened?", "answerType": "mcq", "choices": ["Rotation", "Reflection", "Stretch", "Nothing"], "correctAnswer": "Rotation" },
+    { "id": "nvr-r-b-t2", "subSkill": "reflection", "prompt": "Shape flipped left to right. What happened?", "answerType": "mcq", "choices": ["Reflection", "Rotation", "Resize", "Colour change"], "correctAnswer": "Reflection" }
+  ]
+}

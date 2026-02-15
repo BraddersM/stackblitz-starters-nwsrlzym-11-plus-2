@@ -1,0 +1,101 @@
+{
+  "subject": "maths",
+  "topicId": "ratio-basics",
+  "topicTitle": "Ratio Basics",
+  "level": "intermediate",
+  "intro": {
+    "whatYouWillLearn": [
+      "Using ratios to scale up and down",
+      "Finding totals from ratios",
+      "Sharing amounts in a given ratio"
+    ],
+    "keyRule": "Total parts = add the ratio numbers. Find 1 part by dividing the total. Then multiply for the part you need."
+  },
+  "workedExamples": [
+    {
+      "title": "Example 1",
+      "prompt": "The ratio A:B is 2:5. If A = 12, find B.",
+      "steps": ["2 parts = 12 so 1 part = 12 ÷ 2 = 6", "B is 5 parts so 5 × 6 = 30"],
+      "answer": "30"
+    },
+    {
+      "title": "Example 2",
+      "prompt": "Share 21 in the ratio 2:1.",
+      "steps": ["Total parts = 2 + 1 = 3", "1 part = 21 ÷ 3 = 7", "Shares: 2 parts = 14 and 1 part = 7"],
+      "answer": "14 and 7"
+    }
+  ],
+  "practice": [
+    {
+      "id": "ratio-i-p1",
+      "subSkill": "scale-from-part",
+      "prompt": "The ratio boys:girls is 3:5. If boys = 18, how many girls?",
+      "answerType": "mcq",
+      "choices": ["20", "24", "30", "40"],
+      "correctAnswer": "30",
+      "hints": ["3 parts = 18.", "1 part = 18 ÷ 3 = 6.", "Girls are 5 parts: 5 × 6 = 30."],
+      "solutionSteps": ["1 part = 18 ÷ 3 = 6", "Girls = 5 × 6 = 30"]
+    },
+    {
+      "id": "ratio-i-p2",
+      "subSkill": "find-total-from-ratio",
+      "prompt": "The ratio red:blue is 2:3. There are 25 counters in total. How many are red?",
+      "answerType": "mcq",
+      "choices": ["10", "12", "15", "20"],
+      "correctAnswer": "10",
+      "hints": ["Total parts = 2 + 3 = 5.", "1 part = 25 ÷ 5 = 5.", "Red = 2 parts = 2 × 5 = 10."],
+      "solutionSteps": ["Total parts = 5", "1 part = 25 ÷ 5 = 5", "Red = 2 × 5 = 10"]
+    },
+    {
+      "id": "ratio-i-p3",
+      "subSkill": "share-in-ratio",
+      "prompt": "Share 36 in the ratio 1:2. What is the first share?",
+      "answerType": "mcq",
+      "choices": ["10", "12", "16", "18"],
+      "correctAnswer": "12",
+      "hints": ["Total parts = 1 + 2 = 3.", "1 part = 36 ÷ 3 = 12.", "First share is 1 part = 12."],
+      "solutionSteps": ["Total parts = 3", "1 part = 36 ÷ 3 = 12", "First share = 12"]
+    },
+    {
+      "id": "ratio-i-p4",
+      "subSkill": "share-in-ratio",
+      "prompt": "Share 45 in the ratio 2:3. What is the larger share?",
+      "answerType": "mcq",
+      "choices": ["15", "18", "27", "30"],
+      "correctAnswer": "27",
+      "hints": ["Total parts = 2 + 3 = 5.", "1 part = 45 ÷ 5 = 9.", "Larger share is 3 parts: 3 × 9 = 27."],
+      "solutionSteps": ["Total parts = 5", "1 part = 45 ÷ 5 = 9", "Larger share = 3 × 9 = 27"]
+    },
+    {
+      "id": "ratio-i-p5",
+      "subSkill": "numeric-input",
+      "prompt": "Type the answer: Ratio A:B is 4:1. If B = 7, what is A?",
+      "answerType": "numeric",
+      "correctAnswer": "28",
+      "hints": ["B is 1 part.", "So 1 part = 7.", "A is 4 parts: 4 × 7 = 28."],
+      "solutionSteps": ["1 part = 7", "A = 4 × 7 = 28"]
+    },
+    {
+      "id": "ratio-i-p6",
+      "subSkill": "find-total-from-ratio",
+      "prompt": "The ratio cats:dogs is 5:3. If there are 32 animals in total, how many are dogs?",
+      "answerType": "mcq",
+      "choices": ["12", "15", "18", "20"],
+      "correctAnswer": "12",
+      "hints": ["Total parts = 5 + 3 = 8.", "1 part = 32 ÷ 8 = 4.", "Dogs = 3 parts = 3 × 4 = 12."],
+      "solutionSteps": ["Total parts = 8", "1 part = 32 ÷ 8 = 4", "Dogs = 3 × 4 = 12"]
+    }
+  ],
+  "test": [
+    { "id": "ratio-i-t1", "subSkill": "scale-from-part", "prompt": "Ratio A:B is 2:7. If A = 10, find B.", "answerType": "mcq", "choices": ["20", "25", "30", "35"], "correctAnswer": "35" },
+    { "id": "ratio-i-t2", "subSkill": "find-total-from-ratio", "prompt": "Ratio red:blue is 1:4. Total counters = 30. How many are blue?", "answerType": "mcq", "choices": ["6", "12", "24", "26"], "correctAnswer": "24" },
+    { "id": "ratio-i-t3", "subSkill": "share-in-ratio", "prompt": "Share 28 in the ratio 3:1. What is the smaller share?", "answerType": "mcq", "choices": ["7", "9", "12", "21"], "correctAnswer": "7" },
+    { "id": "ratio-i-t4", "subSkill": "scale-from-part", "prompt": "Ratio boys:girls is 5:3. If girls = 12, how many boys?", "answerType": "mcq", "choices": ["15", "20", "25", "30"], "correctAnswer": "20" },
+    { "id": "ratio-i-t5", "subSkill": "find-total-from-ratio", "prompt": "Ratio cats:dogs is 2:1. Total animals = 21. How many cats?", "answerType": "mcq", "choices": ["7", "12", "14", "18"], "correctAnswer": "14" },
+    { "id": "ratio-i-t6", "subSkill": "share-in-ratio", "prompt": "Share 63 in the ratio 4:5. What is the larger share?", "answerType": "mcq", "choices": ["28", "35", "36", "45"], "correctAnswer": "35" },
+    { "id": "ratio-i-t7", "subSkill": "numeric-input", "prompt": "Type the answer: Ratio P:Q is 3:2. If P = 27, what is Q?", "answerType": "numeric", "correctAnswer": "18" },
+    { "id": "ratio-i-t8", "subSkill": "find-total-from-ratio", "prompt": "Ratio red:green:blue is 2:1:1. Total = 20. How many are red?", "answerType": "mcq", "choices": ["8", "10", "12", "16"], "correctAnswer": "10" },
+    { "id": "ratio-i-t9", "subSkill": "scale-from-part", "prompt": "Ratio A:B is 6:1. If B = 9, what is A?", "answerType": "mcq", "choices": ["36", "45", "54", "63"], "correctAnswer": "54" },
+    { "id": "ratio-i-t10", "subSkill": "share-in-ratio", "prompt": "Share 50 in the ratio 1:4. What is the first share?", "answerType": "mcq", "choices": ["10", "12.5", "20", "40"], "correctAnswer": "10" }
+  ]
+}

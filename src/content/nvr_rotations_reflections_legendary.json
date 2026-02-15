@@ -1,0 +1,61 @@
+{
+  "subject": "nvr",
+  "topicId": "rotations-reflections",
+  "topicTitle": "Rotations & Reflections",
+  "level": "legendary",
+  "intro": {
+    "whatYouWillLearn": [
+      "Tougher transformation recognition",
+      "Distinguishing reflections vs rotations in tricky cases",
+      "Multi-step thinking (choose the single best transformation)"
+    ],
+    "keyRule": "If a shape becomes its mirror image, it’s a reflection. If it turns around a point, it’s a rotation."
+  },
+  "workedExamples": [
+    {
+      "title": "Example 1",
+      "prompt": "Arrow up becomes arrow right.",
+      "steps": ["Up → Right is a 90° clockwise rotation."],
+      "answer": "90° clockwise rotation"
+    }
+  ],
+  "practice": [
+    {
+      "id": "nvr-rr-l-p1",
+      "subSkill": "rotation",
+      "prompt": "Arrow right becomes arrow up. Which transformation is it?",
+      "answerType": "mcq",
+      "choices": ["90° anticlockwise rotation", "90° clockwise rotation", "180° rotation", "Vertical reflection"],
+      "correctAnswer": "90° anticlockwise rotation",
+      "hints": ["Right to up is a quarter turn anticlockwise."],
+      "solutionSteps": ["Right → Up is 90° anticlockwise rotation"]
+    },
+    {
+      "id": "nvr-rr-l-p2",
+      "subSkill": "reflection-vs-rotation",
+      "prompt": "A shape facing left becomes the same shape facing right, like a mirror. Which transformation is it?",
+      "answerType": "mcq",
+      "choices": ["180° rotation", "Vertical reflection", "90° rotation", "Horizontal reflection"],
+      "correctAnswer": "Vertical reflection",
+      "hints": ["Mirror left-right is a vertical reflection.", "Rotation would turn the shape, not mirror it."],
+      "solutionSteps": ["Mirror left-right → vertical reflection"]
+    },
+    {
+      "id": "nvr-rr-l-p3",
+      "subSkill": "rotation",
+      "prompt": "Arrow down becomes arrow left. Which transformation is it?",
+      "answerType": "mcq",
+      "choices": ["90° clockwise rotation", "90° anticlockwise rotation", "180° rotation", "Horizontal reflection"],
+      "correctAnswer": "90° clockwise rotation",
+      "hints": ["Down → Left is a quarter turn clockwise."],
+      "solutionSteps": ["Down → Left is 90° clockwise rotation"]
+    }
+  ],
+  "test": [
+    { "id": "nvr-rr-l-t1", "subSkill": "rotation", "prompt": "Arrow left becomes arrow up. What transformation is it?", "answerType": "mcq", "choices": ["90° clockwise rotation", "90° anticlockwise rotation", "180° rotation", "Vertical reflection"], "correctAnswer": "90° clockwise rotation" },
+    { "id": "nvr-rr-l-t2", "subSkill": "rotation", "prompt": "Arrow up becomes arrow right. What transformation is it?", "answerType": "mcq", "choices": ["90° clockwise rotation", "90° anticlockwise rotation", "180° rotation", "Horizontal reflection"], "correctAnswer": "90° clockwise rotation" },
+    { "id": "nvr-rr-l-t3", "subSkill": "reflection", "prompt": "A shape flips left-to-right (mirror). What is it?", "answerType": "mcq", "choices": ["Vertical reflection", "Horizontal reflection", "180° rotation", "270° rotation"], "correctAnswer": "Vertical reflection" },
+    { "id": "nvr-rr-l-t4", "subSkill": "reflection", "prompt": "A shape flips top-to-bottom (mirror). What is it?", "answerType": "mcq", "choices": ["Horizontal reflection", "Vertical reflection", "90° rotation", "180° rotation"], "correctAnswer": "Horizontal reflection" },
+    { "id": "nvr-rr-l-t5", "subSkill": "rotation", "prompt": "Arrow right becomes arrow down. What transformation is it?", "answerType": "mcq", "choices": ["90° clockwise rotation", "90° anticlockwise rotation", "180° rotation", "Vertical reflection"], "correctAnswer": "90° clockwise rotation" }
+  ]
+}
